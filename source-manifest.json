@@ -1,0 +1,156 @@
+{
+  "dataset": "76t5-zqzr",
+  "metadataUrl": "https://data.seattle.gov/api/views/76t5-zqzr.json",
+  "rowsUpdatedAt": "2026-12-09T02:19:28Z",
+  "collectionStartedAt": "2026-12-09T08:56:56Z",
+  "collectionFinishedAt": "2026-12-09T08:57:03Z",
+  "where": "(applieddate >= '2016-01-01T00:00:00' OR issueddate >= '2016-01-01T00:00:00') AND (upper(description) like '%RETAINING%' OR upper(description) like '%ROCKER%' OR upper(description) like '%ECOLOGY BLOCK%' OR upper(description) like '%ECO BLOCK%' OR upper(description) like '%ECO-BLOCK%' OR upper(description) like '%SEGMENTAL%' OR upper(description) like '%GABION%' OR upper(description) like '%BULKHEAD%' OR upper(description) like '%SLOPE%' OR upper(description) like '%LANDSLIDE%' OR upper(description) like '%SLIDE%' OR upper(description) like '%SOLDIER PILE%' OR upper(description) like '%SHORING%' OR upper(description) like '%SOIL NAIL%' OR upper(description) like '%TIEBACK%' OR upper(description) like '%TIE-BACK%' OR upper(description) like '%TIE BACK%' OR upper(description) like '%WALL%')",
+  "queryUrls": [
+    "https://data.seattle.gov/resource/76t5-zqzr.json?%24where=%28applieddate+%3E%3D+%272016-01-01T00%3A00%3A00%27+OR+issueddate+%3E%3D+%272016-01-01T00%3A00%3A00%27%29+AND+%28upper%28description%29+like+%27%25RETAINING%25%27+OR+upper%28description%29+like+%27%25ROCKER%25%27+OR+upper%28description%29+like+%27%25ECOLOGY+BLOCK%25%27+OR+upper%28description%29+like+%27%25ECO+BLOCK%25%27+OR+upper%28description%29+like+%27%25ECO-BLOCK%25%27+OR+upper%28description%29+like+%27%25SEGMENTAL%25%27+OR+upper%28description%29+like+%27%25GABION%25%27+OR+upper%28description%29+like+%27%25BULKHEAD%25%27+OR+upper%28description%29+like+%27%25SLOPE%25%27+OR+upper%28description%29+like+%27%25LANDSLIDE%25%27+OR+upper%28description%29+like+%27%25SLIDE%25%27+OR+upper%28description%29+like+%27%25SOLDIER+PILE%25%27+OR+upper%28description%29+like+%27%25SHORING%25%27+OR+upper%28description%29+like+%27%25SOIL+NAIL%25%27+OR+upper%28description%29+like+%27%25TIEBACK%25%27+OR+upper%28description%29+like+%27%25TIE-BACK%25%27+OR+upper%28description%29+like+%27%25TIE+BACK%25%27+OR+upper%28description%29+like+%27%25WALL%25%27%29&%24limit=50000&%24order=permitnum&%24offset=0"
+  ],
+  "pageSizes": [
+    2797
+  ],
+  "pageLimit": 50000,
+  "rows": 2797,
+  "descriptionsWithAddressRemoved": 44,
+  "sha256": {
+    "source-full.json.gz": "26f61c83eb5bc6cafa149edb3af4ad35b4878e6b1f8bdaa17732a49bc5ffb9ba",
+    "source.csv.gz": "6174b861941f1424ddbf78116000b7aca629aa77c4d0f51bc264d11998e2e6f5"
+  },
+  "gis": {
+    "groupUrl": "https://www.arcgis.com/sharing/rest/content/items/24f879b022504fc082c7eb45cc5a7f70/data?f=json",
+    "projection": "EPSG:32610",
+    "sources": [
+      {
+        "key": "steep-slope",
+        "url": "https://services.arcgis.com/ZOyb2t4B0UYuYNYH/arcgis/rest/services/Environmentally_Critical_Areas_Steep_Slope/FeatureServer/9",
+        "checkedAt": "2026-12-09T09:03:14Z",
+        "features": 27619,
+        "sha256": "ddc20156fbacc25f77b5b17fabd598dcb6bbbd3512110bb6d2fe1b1b497ca623"
+      },
+      {
+        "key": "potential-slide",
+        "url": "https://services.arcgis.com/ZOyb2t4B0UYuYNYH/arcgis/rest/services/Environmentally_Critical_Areas_Potential_Slide_Areas/FeatureServer/7",
+        "checkedAt": "2026-12-09T09:03:14Z",
+        "features": 48,
+        "sha256": "9c59d1880ee9c2755b5769d3f2017d06888fb3615df8b78db185d549ea26011d"
+      },
+      {
+        "key": "known-slide-areas",
+        "url": "https://services.arcgis.com/ZOyb2t4B0UYuYNYH/arcgis/rest/services/Environmentally_Critical_Areas_Known_Slides/FeatureServer/1",
+        "checkedAt": "2026-12-09T09:03:14Z",
+        "features": 624,
+        "sha256": "fbe4bd711d8b63f2164c083d4f18906df1bd2968af4e82c6e42acf9328b3a207"
+      },
+      {
+        "key": "neighborhoods",
+        "url": "https://services.arcgis.com/ZOyb2t4B0UYuYNYH/arcgis/rest/services/nma_nhoods_sub/FeatureServer/0",
+        "checkedAt": "2026-12-09T09:03:14Z",
+        "features": 94,
+        "sha256": "40d61b1c999cf4ed41e1f82445348528367b2470677c008ac54e547f4a3b863a"
+      }
+    ]
+  },
+  "externalSources": [
+    {
+      "id": "permits",
+      "label": "SDCI Building Permits",
+      "publisher": "City of Seattle",
+      "url": "https://data.seattle.gov/Built-Environment/Building-Permits/76t5-zqzr/about_data",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "dictionary",
+      "label": "SDCI Building Permits field dictionary",
+      "publisher": "City of Seattle",
+      "url": "https://data.seattle.gov/api/views/76t5-zqzr.json",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "walls",
+      "label": "Retaining Walls & Rockeries",
+      "publisher": "Seattle Department of Construction and Inspections",
+      "url": "https://www.seattle.gov/construction-and-inspections/permits/common-projects/retaining-walls-and-rockeries",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "performance",
+      "label": "Construction Permit Performance",
+      "publisher": "Seattle Department of Construction and Inspections",
+      "url": "https://www.seattle.gov/construction-and-inspections/about-us/construction-permit-performance",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "terms",
+      "label": "Seattle Open Data terms of use",
+      "publisher": "City of Seattle",
+      "url": "https://data.seattle.gov/stories/s/Terms-of-Use/6ukr-wvup/",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "license",
+      "label": "Creative Commons Attribution International license",
+      "publisher": "Creative Commons",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "steep-slope",
+      "label": "ECA: Steep Slope",
+      "publisher": "Seattle GIS",
+      "url": "https://services.arcgis.com/ZOyb2t4B0UYuYNYH/arcgis/rest/services/Environmentally_Critical_Areas_Steep_Slope/FeatureServer/9",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "potential-slide",
+      "label": "ECA: Potential Slide Areas",
+      "publisher": "Seattle GIS",
+      "url": "https://services.arcgis.com/ZOyb2t4B0UYuYNYH/arcgis/rest/services/Environmentally_Critical_Areas_Potential_Slide_Areas/FeatureServer/7",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "known-slide-areas",
+      "label": "ECA: Known Slide (Affected Property)",
+      "publisher": "Seattle GIS",
+      "url": "https://services.arcgis.com/ZOyb2t4B0UYuYNYH/arcgis/rest/services/Environmentally_Critical_Areas_Known_Slides/FeatureServer/1",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "neighborhoods",
+      "label": "Seattle large neighborhood areas (L_HOOD)",
+      "publisher": "Seattle GIS",
+      "url": "https://services.arcgis.com/ZOyb2t4B0UYuYNYH/arcgis/rest/services/nma_nhoods_sub/FeatureServer/0",
+      "checkedAt": "2026-12-09"
+    }
+  ],
+  "display": {
+    "published_on": "2026-12-09",
+    "chart_width": 1200,
+    "chart_height": 675,
+    "city_addition_alteration_goal_days": 30,
+    "city_addition_alteration_goal_percentile": 75,
+    "city_addition_alteration_current_p75_days": 64
+  },
+  "portal": {
+    "method": "Spot check, not a probability sample of all records. Applicant answer to the Portal question on environmentally critical areas, read in a regular browser session. Inside: random.Random(20261209).sample of 20 from the 95 flagged issued or open records. Outside: the same generator first drew 60 of 293 unflagged records; after sorting those 60 by permit number, the first 20 were checked, so the outside group leans toward older records (19 of 20 accepted applications dated 2020-2022). The Portal question covers every ECA category, so it does not measure how many parcels the address-point test misses; that needs parcel outlines tested against the same layers.",
+    "seed": 20261209,
+    "eligible_issued_and_open": 388,
+    "flagged_inside": 95,
+    "attempted": 40,
+    "visible": 39,
+    "not_accessible": 1,
+    "matched": 27,
+    "inside_visible": 20,
+    "inside_yes": 17,
+    "outside_visible": 19,
+    "outside_yes": 9,
+    "checked_at_utc": "2026-12-09T10:11Z",
+    "first_attempt": {
+      "attempted": 10,
+      "not_accessible": 10,
+      "note": "automated requests on 2026-12-09 around 09:10 UTC received a Cloudflare challenge"
+    },
+    "outside_selection": "first 20 by permit number of a random sample of 60"
+  }
+}

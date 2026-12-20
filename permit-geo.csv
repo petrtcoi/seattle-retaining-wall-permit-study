@@ -1,0 +1,556 @@
+permitnum,district,eca_point,eca_15m,eca_30m,eca_layers
+6553905-CN,Capitol Hill,1,1,1,potential-slide
+6577733-CN,Northgate,0,1,1,
+6617876-CN,Central Area,0,0,0,
+6620239-CN,Delridge,0,1,1,
+6642717-CN,Downtown,0,0,0,
+6706448-CN,Queen Anne,0,1,1,
+6708410-CN,Rainier Valley,0,0,1,
+6714595-CN,Delridge,1,1,1,steep-slope
+6714596-CN,Delridge,0,0,1,
+6714597-CN,Delridge,0,0,1,
+6716782-CN,West Seattle,1,1,1,known-slide-areas
+6734438-CN,Magnolia,1,1,1,potential-slide
+6735432-CN,Delridge,1,1,1,potential-slide
+6738315-CN,Queen Anne,0,1,1,
+6738793-CN,Capitol Hill,0,1,1,
+6740090-CN,Beacon Hill,1,1,1,potential-slide
+6752112-CN,Lake City,1,1,1,steep-slope|potential-slide
+6752781-CN,Beacon Hill,1,1,1,potential-slide
+6756322-CN,Lake City,1,1,1,steep-slope
+6757008-CN,Northwest,1,1,1,steep-slope
+6760428-CN,Rainier Valley,1,1,1,potential-slide
+6760429-CN,West Seattle,1,1,1,potential-slide
+6761674-CN,Northgate,0,0,0,
+6761937-CN,Queen Anne,0,0,1,
+6763567-CN,West Seattle,1,1,1,steep-slope|potential-slide
+6765659-CN,West Seattle,0,1,1,
+6768466-CN,Ballard,0,0,0,
+6768745-CN,Magnolia,1,1,1,steep-slope|potential-slide
+6769534-CN,Northeast,0,0,1,
+6770572-CN,Greater Duwamish,0,1,1,
+6771408-CN,Lake City,0,0,1,
+6772651-CN,Beacon Hill,1,1,1,potential-slide
+6773648-CN,Queen Anne,0,0,1,
+6773697-CN,Capitol Hill,0,0,1,
+6773703-CN,Capitol Hill,0,1,1,
+6774154-CN,Capitol Hill,0,1,1,
+6777688-CN,Beacon Hill,1,1,1,potential-slide
+6779148-CN,Queen Anne,1,1,1,steep-slope
+6780053-CN,West Seattle,1,1,1,potential-slide
+6780390-CN,West Seattle,1,1,1,steep-slope|potential-slide
+6780396-CN,Central Area,1,1,1,potential-slide
+6781560-CN,Capitol Hill,0,1,1,
+6783416-CN,Delridge,0,1,1,
+6783580-CN,Central Area,0,1,1,
+6786011-CN,Magnolia,0,1,1,
+6790130-CN,North Central,0,1,1,
+6790504-CN,Delridge,0,1,1,
+6791698-CN,West Seattle,1,1,1,potential-slide
+6793191-CN,Queen Anne,1,1,1,potential-slide
+6794554-CN,Magnolia,1,1,1,potential-slide
+6794614-CN,North Central,0,0,0,
+6795420-CN,Ballard,0,0,0,
+6796999-CN,Central Area,0,0,1,
+6797045-CN,Capitol Hill,0,0,0,
+6797539-CN,Queen Anne,1,1,1,potential-slide
+6799848-CN,Central Area,1,1,1,steep-slope
+6800403-CN,Rainier Valley,0,0,0,
+6800666-CN,Northwest,1,1,1,potential-slide
+6801483-CN,Rainier Valley,0,1,1,
+6803567-CN,Central Area,0,1,1,
+6804524-CN,North Central,0,0,1,
+6804603-CN,Magnolia,0,1,1,
+6805271-CN,Delridge,0,1,1,
+6805376-CN,North Central,0,0,1,
+6806003-CN,Central Area,0,1,1,
+6806412-CN,West Seattle,0,0,1,
+6806478-CN,Rainier Valley,1,1,1,potential-slide
+6808108-CN,Central Area,0,1,1,
+6808808-CN,Queen Anne,0,1,1,
+6810013-CN,Queen Anne,0,1,1,
+6811635-CN,Queen Anne,0,0,1,
+6811786-CN,Central Area,0,1,1,
+6811803-CN,Queen Anne,0,1,1,
+6815018-CN,West Seattle,0,1,1,
+6815483-CN,Central Area,0,1,1,
+6815601-CN,Capitol Hill,0,0,0,
+6816446-CN,Northgate,0,0,0,
+6817826-CN,Central Area,0,1,1,
+6818069-DM,University District,0,1,1,
+6820377-CN,West Seattle,0,1,1,
+6821757-CN,Northeast,0,0,0,
+6822820-CN,Downtown,0,0,1,
+6823390-CN,West Seattle,0,0,0,
+6823835-CN,West Seattle,0,1,1,
+6824061-CN,Northgate,0,0,0,
+6824119-CN,Ballard,0,0,0,
+6824547-CN,Northeast,1,1,1,steep-slope|potential-slide
+6824664-CN,Rainier Valley,0,1,1,
+6825024-CN,North Central,0,0,0,
+6825780-CN,Central Area,0,1,1,
+6826304-CN,Lake City,0,1,1,
+6826381-GR,Queen Anne,1,1,1,potential-slide
+6826385-CN,Northwest,0,0,1,
+6826900-CN,Central Area,0,0,0,
+6827579-CN,Rainier Valley,1,1,1,potential-slide
+6828050-CN,Beacon Hill,0,1,1,
+6828804-CN,Capitol Hill,0,1,1,
+6828844-CN,Beacon Hill,0,0,0,
+6828937-CN,North Central,0,1,1,
+6829095-GR,West Seattle,1,1,1,steep-slope|potential-slide
+6830842-CN,Capitol Hill,0,1,1,
+6831070-CN,Queen Anne,1,1,1,steep-slope
+6831761-CN,Rainier Valley,0,0,1,
+6831787-GR,Magnolia,0,0,0,
+6832457-CN,Ballard,0,1,1,
+6832910-GR,Magnolia,0,1,1,
+6833643-CN,Northwest,1,1,1,potential-slide
+6833850-CN,Capitol Hill,0,0,0,
+6833979-CN,Magnolia,0,0,1,
+6834020-CN,Northwest,0,0,0,
+6834239-CN,North Central,0,1,1,
+6834361-CN,Capitol Hill,0,0,0,
+6835001-CN,Queen Anne,1,1,1,steep-slope
+6835302-CN,Northwest,0,0,0,
+6836240-CN,West Seattle,1,1,1,steep-slope
+6836407-CN,Northeast,0,1,1,
+6838184-CN,Central Area,0,1,1,
+6838457-CN,Capitol Hill,0,0,1,
+6839660-CN,Northeast,0,0,1,
+6839871-CN,West Seattle,1,1,1,steep-slope
+6840632-CN,Magnolia,0,0,1,
+6840804-CN,Queen Anne,0,0,0,
+6843541-CN,University District,0,1,1,
+6843661-CN,Magnolia,1,1,1,potential-slide
+6845070-CN,West Seattle,1,1,1,potential-slide
+6845310-CN,West Seattle,1,1,1,potential-slide|known-slide-areas
+6845348-CN,Central Area,1,1,1,potential-slide
+6845509-CN,West Seattle,1,1,1,potential-slide
+6846587-CN,North Central,0,1,1,
+6846819-CN,University District,0,0,0,
+6847926-CN,West Seattle,1,1,1,steep-slope
+6848190-CN,North Central,0,0,0,
+6848994-CN,West Seattle,1,1,1,potential-slide
+6849295-CN,Northeast,0,0,0,
+6851308-CN,Magnolia,1,1,1,potential-slide
+6852041-CN,Northeast,0,0,0,
+6853024-CN,Delridge,1,1,1,potential-slide
+6853700-CN,West Seattle,1,1,1,steep-slope|potential-slide|known-slide-areas
+6853808-CN,Rainier Valley,0,0,0,
+6855301-CN,North Central,1,1,1,steep-slope
+6856306-CN,Queen Anne,1,1,1,potential-slide
+6856681-CN,West Seattle,0,0,1,
+6859415-CN,Northwest,1,1,1,potential-slide
+6859565-CN,Queen Anne,0,0,1,
+6860088-CN,Ballard,0,0,0,
+6860401-GR,West Seattle,1,1,1,potential-slide
+6860712-CN,Queen Anne,0,0,0,
+6861578-CN,Beacon Hill,0,0,0,
+6861755-CN,Northeast,1,1,1,potential-slide
+6862050-CN,West Seattle,1,1,1,potential-slide
+6863676-CN,Capitol Hill,0,1,1,
+6864354-DM,North Central,0,0,1,
+6865164-CN,Beacon Hill,0,0,1,
+6865414-CN,Queen Anne,0,0,0,
+6866583-CN,Central Area,0,0,1,
+6867003-CN,Queen Anne,0,1,1,
+6867519-CN,Northeast,0,0,0,
+6867746-CN,Capitol Hill,1,1,1,potential-slide
+6867923-CN,Rainier Valley,0,1,1,
+6868150-CN,Rainier Valley,0,1,1,
+6868216-CN,West Seattle,0,0,0,
+6868930-CN,Queen Anne,1,1,1,potential-slide
+6869036-CN,Rainier Valley,0,1,1,
+6869556-CN,West Seattle,0,1,1,
+6869599-CN,Northwest,1,1,1,potential-slide
+6871155-CN,North Central,0,1,1,
+6872605-CN,Rainier Valley,0,0,0,
+6872762-CN,Beacon Hill,0,0,0,
+6873251-DM,North Central,0,1,1,
+6874551-CN,Ballard,0,0,0,
+6874764-CN,Capitol Hill,1,1,1,potential-slide
+6875132-CN,Central Area,0,0,0,
+6875466-CN,Ballard,0,0,0,
+6875846-CN,Queen Anne,1,1,1,potential-slide
+6875871-CN,Lake City,0,1,1,
+6876141-CN,West Seattle,1,1,1,potential-slide
+6876494-CN,Rainier Valley,0,0,1,
+6876820-DM,Ballard,0,0,0,
+6878105-CN,West Seattle,0,1,1,
+6878662-CN,Magnolia,1,1,1,potential-slide
+6880309-CN,Capitol Hill,0,0,0,
+6880574-CN,Magnolia,0,0,0,
+6880866-CN,Queen Anne,0,1,1,
+6880869-CN,Capitol Hill,1,1,1,steep-slope|potential-slide
+6883034-CN,Magnolia,0,0,1,
+6883211-CN,Rainier Valley,0,0,0,
+6883476-CN,Rainier Valley,0,0,0,
+6883586-CN,West Seattle,0,1,1,
+6883907-CN,Ballard,0,1,1,
+6884749-CN,Capitol Hill,0,0,0,
+6885059-CN,University District,0,0,0,
+6885830-CN,Seward Park,0,0,0,
+6885842-CN,Queen Anne,0,1,1,
+6885975-CN,Cascade,0,0,0,
+6886675-CN,University District,0,0,0,
+6886712-CN,Central Area,0,1,1,
+6886740-CN,Queen Anne,0,0,1,
+6886746-CN,Northeast,0,1,1,
+6888543-CN,North Central,0,1,1,
+6890291-CN,Queen Anne,1,1,1,steep-slope
+6890293-CN,Rainier Valley,0,1,1,
+6890583-CN,Northeast,0,0,0,
+6891074-CN,Rainier Valley,0,0,1,
+6891167-CN,Seward Park,0,1,1,
+6891360-CN,Capitol Hill,0,0,1,
+6891636-CN,West Seattle,0,1,1,
+6891930-CN,Queen Anne,0,0,1,
+6892959-CN,Rainier Valley,0,1,1,
+6894884-DM,Ballard,0,0,0,
+6898125-CN,North Central,0,0,0,
+6898400-CN,Northgate,0,0,0,
+6898489-CN,Northwest,0,1,1,
+6898664-CN,Magnolia,0,0,0,
+6898935-CN,Interbay,1,1,1,potential-slide
+6900407-CN,West Seattle,0,0,1,
+6901411-CN,Lake City,1,1,1,steep-slope|potential-slide
+6902636-CN,Ballard,0,0,0,
+6902924-CN,Capitol Hill,0,0,0,
+6903027-CN,Capitol Hill,0,0,0,
+6904923-CN,Delridge,0,1,1,
+6905954-CN,Rainier Valley,1,1,1,steep-slope|potential-slide|known-slide-areas
+6909145-CN,Rainier Valley,1,1,1,steep-slope|potential-slide|known-slide-areas
+6909149-CN,Central Area,0,0,1,
+6909368-CN,Capitol Hill,0,1,1,
+6909557-GR,West Seattle,1,1,1,steep-slope|potential-slide
+6909685-CN,Northeast,0,1,1,
+6909788-CN,West Seattle,1,1,1,steep-slope|potential-slide
+6910121-CN,Northwest,0,0,0,
+6910407-CN,Northwest,1,1,1,potential-slide
+6913766-CN,Seward Park,0,1,1,
+6914016-CN,North Central,0,0,0,
+6914231-CN,Capitol Hill,0,0,0,
+6916753-CN,University District,0,1,1,
+6916780-CN,Northgate,0,1,1,
+6916900-CN,Central Area,0,0,0,
+6917080-CN,Central Area,0,0,0,
+6917268-CN,North Central,1,1,1,steep-slope
+6917270-CN,Queen Anne,0,1,1,
+6917387-CN,Magnolia,0,1,1,
+6917491-CN,Queen Anne,0,1,1,
+6918054-CN,North Central,0,1,1,
+6920870-CN,Rainier Valley,1,1,1,potential-slide
+6922107-CN,Rainier Valley,0,1,1,
+6922671-CN,Rainier Valley,1,1,1,steep-slope
+6923156-GR,Ballard,0,0,0,
+6923193-CN,Central Area,0,1,1,
+6923256-CN,Queen Anne,0,1,1,
+6923260-CN,Queen Anne,1,1,1,steep-slope
+6924086-CN,North Central,1,1,1,steep-slope
+6924336-CN,Magnolia,0,1,1,
+6925276-CN,Northeast,0,0,1,
+6925655-CN,Queen Anne,1,1,1,potential-slide
+6926295-CN,Northeast,0,0,1,
+6926334-CN,Central Area,1,1,1,potential-slide
+6928264-CN,Magnolia,1,1,1,potential-slide
+6929760-CN,Ballard,1,1,1,steep-slope
+6930538-CN,Northeast,0,0,0,
+6931533-CN,Magnolia,1,1,1,potential-slide|known-slide-areas
+6931926-CN,West Seattle,1,1,1,steep-slope|potential-slide|known-slide-areas
+6932339-CN,North Central,0,0,1,
+6932478-CN,Queen Anne,1,1,1,potential-slide
+6932559-CN,Seward Park,0,0,1,
+6932619-CN,Magnolia,1,1,1,steep-slope|potential-slide
+6932694-CN,Central Area,1,1,1,potential-slide
+6932759-CN,Ballard,0,0,0,
+6936052-CN,Northwest,0,1,1,
+6936573-CN,West Seattle,0,0,1,
+6937306-CN,Lake City,0,0,1,
+6938205-CN,Queen Anne,0,0,0,
+6940585-CN,Northwest,0,0,0,
+6941338-CN,Capitol Hill,1,1,1,potential-slide
+6941728-CN,Capitol Hill,0,1,1,
+6942297-CN,North Central,0,1,1,
+6942519-CN,Rainier Valley,0,1,1,
+6943616-CN,Northeast,0,1,1,
+6946581-CN,West Seattle,1,1,1,potential-slide|known-slide-areas
+6948123-CN,Northeast,1,1,1,potential-slide
+6949518-CN,Capitol Hill,1,1,1,known-slide-areas
+6950012-CN,Rainier Valley,0,1,1,
+6950100-CN,Ballard,0,1,1,
+6950369-CN,Queen Anne,0,1,1,
+6950724-CN,Queen Anne,0,1,1,
+6950727-CN,Magnolia,1,1,1,steep-slope|potential-slide
+6951963-GR,West Seattle,0,1,1,
+6952336-CN,Rainier Valley,0,0,1,
+6953194-CN,North Central,0,1,1,
+6954540-CN,Central Area,0,0,0,
+6955663-CN,Queen Anne,0,1,1,
+6955709-DM,Lake City,0,0,0,
+6956277-CN,Delridge,1,1,1,potential-slide
+6957919-CN,North Central,0,1,1,
+6958255-CN,Ballard,0,1,1,
+6958535-CN,Rainier Valley,0,1,1,
+6958588-CN,North Central,0,0,0,
+6959104-CN,Beacon Hill,0,0,0,
+6959893-CN,Beacon Hill,0,0,1,
+6960116-CN,Lake City,0,1,1,
+6960600-CN,Queen Anne,0,1,1,
+6960829-CN,Magnolia,0,0,0,
+6961548-DM,North Central,0,1,1,
+6962444-CN,Northeast,0,0,1,
+6962817-CN,West Seattle,0,0,1,
+6962997-CN,Central Area,0,1,1,
+6963712-CN,Queen Anne,0,0,0,
+6964103-CN,Queen Anne,0,1,1,
+6964849-CN,Ballard,0,0,0,
+6967982-CN,Central Area,0,0,1,
+6968225-CN,Northwest,0,0,0,
+6968542-CN,Rainier Valley,0,0,1,
+6968759-CN,North Central,0,1,1,
+6969562-CN,Capitol Hill,0,1,1,
+6970399-CN,North Central,0,0,0,
+6972032-CN,West Seattle,0,0,0,
+6972077-CN,Magnolia,0,1,1,
+6972082-CN,West Seattle,0,0,0,
+6972305-CN,North Central,0,1,1,
+6973196-CN,Magnolia,0,0,0,
+6974153-CN,Central Area,0,0,0,
+6977676-DM,Ballard,0,0,1,
+6977991-CN,Northwest,1,1,1,potential-slide
+6979699-CN,Queen Anne,0,1,1,
+6979766-CN,Rainier Valley,0,0,0,
+6980812-CN,Rainier Valley,0,1,1,
+6981613-CN,Rainier Valley,1,1,1,steep-slope
+6981627-CN,Magnolia,0,1,1,
+6982891-CN,Northgate,0,1,1,
+6983834-CN,Magnolia,0,0,0,
+6983899-CN,Northgate,1,1,1,steep-slope
+6984955-CN,Northeast,0,1,1,
+6986029-CN,West Seattle,1,1,1,potential-slide
+6987201-CN,North Central,0,0,1,
+6988361-CN,Queen Anne,0,1,1,
+6988880-CN,Delridge,0,1,1,
+6988935-CN,Delridge,1,1,1,potential-slide
+6992003-CN,Central Area,0,0,1,
+6992579-CN,North Central,0,1,1,
+6992583-CN,North Central,0,1,1,
+6992748-CN,North Central,0,0,1,
+6992763-CN,Northeast,1,1,1,potential-slide
+6992867-CN,Rainier Valley,0,0,0,
+6993027-CN,Delridge,1,1,1,potential-slide|known-slide-areas
+6993118-CN,West Seattle,0,1,1,
+6993549-CN,West Seattle,0,1,1,
+6995407-DM,Downtown,0,0,1,
+6995432-CN,North Central,0,0,0,
+6996351-CN,Queen Anne,0,0,0,
+6998248-CN,Ballard,0,0,0,
+6999006-CN,Magnolia,1,1,1,potential-slide
+6999791-CN,Northwest,0,0,0,
+7000486-CN,Capitol Hill,1,1,1,potential-slide
+7000490-CN,Capitol Hill,1,1,1,potential-slide
+7001404-CN,Queen Anne,1,1,1,potential-slide
+7001662-CN,Seward Park,1,1,1,steep-slope
+7001915-CN,Magnolia,0,0,1,
+7002648-CN,Magnolia,0,0,1,
+7003291-CN,Magnolia,0,1,1,
+7003639-CN,Rainier Valley,0,1,1,
+7006065-CN,Magnolia,0,1,1,
+7006709-CN,Magnolia,0,1,1,
+7007110-CN,Delridge,1,1,1,potential-slide
+7008191-CN,Central Area,1,1,1,potential-slide
+7008788-CN,Rainier Valley,1,1,1,steep-slope|potential-slide
+7009545-CN,Magnolia,1,1,1,potential-slide
+7009551-CN,West Seattle,0,1,1,
+7009819-CN,Northeast,0,1,1,
+7010474-CN,West Seattle,0,1,1,
+7011547-CN,Queen Anne,0,1,1,
+7011551-CN,Magnolia,1,1,1,potential-slide
+7011560-CN,Lake City,0,1,1,
+7012219-CN,Queen Anne,1,1,1,steep-slope
+7012490-CN,Northeast,0,0,0,
+7012638-GR,Interbay,0,0,0,
+7014452-CN,Delridge,0,0,1,
+7015480-CN,Queen Anne,0,1,1,
+7015914-CN,Northeast,0,1,1,
+7016646-CN,West Seattle,1,1,1,potential-slide|known-slide-areas
+7018309-CN,Rainier Valley,0,1,1,
+7018832-CN,Queen Anne,0,1,1,
+7019373-CN,Queen Anne,0,1,1,
+7020609-CN,Lake City,1,1,1,steep-slope|potential-slide
+7022323-CN,Central Area,1,1,1,potential-slide
+7022522-CN,Ballard,0,0,0,
+7023193-CN,Northeast,0,1,1,
+7025253-CN,Lake City,0,1,1,
+7025775-CN,Capitol Hill,0,0,1,
+7025778-CN,Northeast,0,0,1,
+7026704-CN,Capitol Hill,0,0,0,
+7026871-CN,Capitol Hill,0,0,0,
+7027386-CN,West Seattle,0,0,0,
+7027913-CN,Central Area,0,0,0,
+7028656-CN,Queen Anne,0,1,1,
+7028660-CN,Magnolia,1,1,1,potential-slide
+7029033-CN,North Central,0,0,0,
+7031235-CN,Lake City,1,1,1,potential-slide
+7032500-CN,Central Area,0,1,1,
+7033003-CN,North Central,0,0,0,
+7033004-CN,Beacon Hill,0,0,1,
+7033206-CN,Northgate,0,1,1,
+7033474-CN,North Central,0,1,1,
+7034018-CN,Queen Anne,0,1,1,
+7035202-CN,Capitol Hill,0,0,1,
+7035405-CN,Queen Anne,0,0,0,
+7037615-CN,Queen Anne,0,0,1,
+7040296-CN,Capitol Hill,0,0,0,
+7040672-CN,Rainier Valley,0,1,1,
+7041337-CN,Capitol Hill,0,0,0,
+7041342-CN,Seward Park,0,1,1,
+7041577-CN,Queen Anne,1,1,1,steep-slope
+7042168-CN,Northwest,0,0,1,
+7043071-CN,Northeast,0,0,0,
+7043746-CN,Northwest,0,0,0,
+7044414-CN,Northgate,0,0,0,
+7045199-CN,Rainier Valley,1,1,1,potential-slide
+7045200-CN,North Central,0,1,1,
+7046003-CN,Ballard,0,0,1,
+7046541-CN,Beacon Hill,0,0,0,
+7047137-CN,Seward Park,1,1,1,steep-slope
+7047479-CN,Beacon Hill,0,0,1,
+7047747-CN,Magnolia,0,0,1,
+7047961-CN,North Central,0,1,1,
+7052534-CN,Northeast,0,1,1,
+7053205-CN,West Seattle,1,1,1,steep-slope|potential-slide
+7053917-CN,Queen Anne,0,1,1,
+7053941-CN,Capitol Hill,0,0,0,
+7054340-CN,West Seattle,0,1,1,
+7055413-CN,North Central,0,1,1,
+7056876-CN,Central Area,1,1,1,potential-slide
+7056934-CN,Rainier Valley,0,1,1,
+7057498-CN,West Seattle,0,0,1,
+7058579-CN,Central Area,1,1,1,potential-slide
+7059482-CN,Central Area,0,1,1,
+7059704-CN,Capitol Hill,0,1,1,
+7060436-CN,Capitol Hill,0,0,0,
+7062388-CN,Queen Anne,0,1,1,
+7062673-CN,Queen Anne,0,1,1,
+7064963-CN,Capitol Hill,0,0,0,
+7064975-CN,Capitol Hill,0,0,1,
+7067784-CN,Northeast,0,1,1,
+7069534-CN,West Seattle,0,0,0,
+7070292-CN,Ballard,0,0,0,
+7071129-CN,Queen Anne,0,0,0,
+7071298-CN,Magnolia,0,1,1,
+7072211-CN,Rainier Valley,0,1,1,
+7073539-CN,Northwest,1,1,1,potential-slide
+7073602-CN,Greater Duwamish,0,0,0,
+7074992-CN,Ballard,0,1,1,
+7075468-CN,Central Area,1,1,1,potential-slide
+7075887-DM,North Central,0,0,0,
+7078671-CN,Queen Anne,0,1,1,
+7078700-CN,Central Area,1,1,1,potential-slide
+7080716-CN,Northwest,0,0,1,
+7080841-CN,Central Area,0,1,1,
+7081618-DM,Rainier Valley,0,1,1,
+7083057-CN,Queen Anne,1,1,1,potential-slide
+7083181-CN,Delridge,0,1,1,
+7085173-CN,Capitol Hill,0,0,0,
+7085655-CN,Ballard,0,0,0,
+7085734-CN,North Central,0,1,1,
+7087197-CN,Magnolia,0,0,1,
+7087872-CN,North Central,0,1,1,
+7091637-CN,North Central,0,0,1,
+7093375-CN,Northwest,0,0,0,
+7093895-CN,Rainier Valley,0,1,1,
+7095169-CN,Northeast,0,0,1,
+7096547-CN,Queen Anne,0,1,1,
+7098389-CN,Rainier Valley,1,1,1,steep-slope|potential-slide
+7099030-CN,Seward Park,0,0,1,
+7101728-CN,North Central,0,0,0,
+7102255-CN,Greater Duwamish,0,0,0,
+7102448-CN,Queen Anne,0,0,0,
+7102733-CN,Northeast,0,0,0,
+7103555-CN,Beacon Hill,0,1,1,
+7103677-CN,Queen Anne,1,1,1,potential-slide
+7106225-CN,Rainier Valley,0,0,0,
+7107271-CN,North Central,0,1,1,
+7108702-CN,Rainier Valley,1,1,1,potential-slide
+7108703-CN,Rainier Valley,1,1,1,steep-slope|potential-slide
+7108919-CN,Rainier Valley,0,1,1,
+7109883-DM,University District,0,0,0,
+7110555-CN,Rainier Valley,0,1,1,
+7110773-CN,Northgate,0,0,0,
+7112203-CN,West Seattle,0,0,1,
+7112378-CN,Central Area,0,1,1,
+7113406-CN,Northgate,0,1,1,
+7113413-CN,Magnolia,0,1,1,
+7113415-CN,Central Area,0,0,0,
+7113533-CN,Northeast,0,1,1,
+7116830-CN,West Seattle,0,0,0,
+7117964-CN,Northwest,0,1,1,
+7118490-CN,Rainier Valley,0,1,1,
+7121549-CN,Rainier Valley,0,1,1,
+7123501-CN,Queen Anne,0,1,1,
+7123518-CN,West Seattle,0,1,1,
+7124017-CN,Capitol Hill,0,1,1,
+7124213-CN,Rainier Valley,0,1,1,
+7125976-CN,North Central,0,1,1,
+7126143-CN,Central Area,1,1,1,potential-slide
+7126549-CN,Magnolia,1,1,1,potential-slide
+7127339-CN,Central Area,0,0,0,
+7127492-CN,Central Area,1,1,1,potential-slide
+7129306-CN,Magnolia,1,1,1,potential-slide
+7130168-CN,Queen Anne,0,0,1,
+7131176-CN,Rainier Valley,0,1,1,
+7131539-CN,West Seattle,0,0,1,
+7133362-CN,Capitol Hill,0,0,1,
+7134122-CN,Downtown,1,1,1,known-slide-areas
+7134149-CN,Queen Anne,0,1,1,
+7134328-CN,Capitol Hill,0,1,1,
+7137702-CN,Seward Park,0,1,1,
+7138085-CN,University District,0,1,1,
+7138968-CN,Seward Park,0,1,1,
+7139184-CN,Rainier Valley,0,0,0,
+7139708-CN,West Seattle,0,1,1,
+7141843-CN,Central Area,1,1,1,potential-slide
+7142252-CN,University District,0,1,1,
+7142463-CN,Central Area,0,0,1,
+7142485-CN,North Central,1,1,1,steep-slope
+7142593-CN,Seward Park,1,1,1,steep-slope
+7142802-CN,Northwest,0,0,0,
+7142846-CN,Seward Park,0,0,1,
+7143673-CN,North Central,0,1,1,
+7143932-CN,Queen Anne,0,1,1,
+7143996-DM,Magnolia,0,0,0,
+7144915-CN,Queen Anne,0,1,1,
+7144989-CN,North Central,0,1,1,
+7145060-CN,Magnolia,1,1,1,potential-slide
+7145491-CN,Northeast,0,1,1,
+7145786-CN,Delridge,1,1,1,steep-slope|potential-slide
+7145943-CN,Magnolia,0,0,0,
+7146347-CN,Central Area,0,0,0,
+7146743-CN,Rainier Valley,0,0,1,
+7146955-CN,Capitol Hill,0,0,0,
+7146959-GR,Northeast,0,1,1,
+7147063-CN,Delridge,0,1,1,
+7147761-CN,North Central,0,0,1,
+7154644-CN,Magnolia,0,0,1,
+7155073-CN,Queen Anne,0,0,1,
+7155569-CN,Northeast,0,0,1,
+7155721-CN,Northeast,0,1,1,
+7156532-CN,Lake City,0,1,1,
+7157903-CN,Queen Anne,0,1,1,
+7158061-CN,Queen Anne,0,0,0,
+7158235-CN,Lake City,0,0,1,
+7158659-GR,North Central,0,1,1,
+7158680-CN,Magnolia,1,1,1,steep-slope|potential-slide|known-slide-areas
+7160851-CN,Capitol Hill,0,1,1,
+7161103-CN,Capitol Hill,0,1,1,
+7161705-CN,Lake City,0,1,1,
+7162084-CN,Queen Anne,0,1,1,
+7163333-CN,West Seattle,0,0,1,
+7166859-CN,North Central,0,1,1,
+7167525-CN,Northeast,0,1,1,
+7170090-CN,Central Area,0,1,1,
+7171351-CN,Northeast,0,1,1,
+7173880-CN,Northeast,0,0,0,

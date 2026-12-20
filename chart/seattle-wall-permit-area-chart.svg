@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc" font-family="Helvetica,Arial,sans-serif">
+<title id="title">Permit time by Seattle area</title><desc id="desc">Central Area: 228 median days (n=26), median declared estimate $24,000; Rainier Valley: 204 median days (n=33), median declared estimate $30,000; Queen Anne: 157 median days (n=45), median declared estimate $30,000; Magnolia: 147 median days (n=27), median declared estimate $25,000; West Seattle: 124 median days (n=27), median declared estimate $40,000; North Central: 116 median days (n=31), median declared estimate $26,500; Capitol Hill: 102 median days (n=30), median declared estimate $24,000; Northeast: 83 median days (n=27), median declared estimate $20,000; Other areas: 177 median days (n=73), median declared estimate $20,000</desc>
+<rect width="1200" height="675" fill="#fbfaf6"/>
+<text x="60" y="83" fill="#17231f" font-size="44" text-anchor="start" font-weight="700">Permit time by Seattle area</text>
+<text x="60" y="126" fill="#5f6b66" font-size="24" text-anchor="start" font-weight="400">Median calendar days from accepted application to issuance</text>
+<path d="M60 587H1140" stroke="#c8cec8"/>
+<text x="60" y="615" fill="#5f6b66" font-size="17" text-anchor="start" font-weight="400">Source: Seattle Slope &amp; Wall analysis of City of Seattle SDCI building permit records, updated 2026-12-09. CC BY 4.0.</text>
+<text x="60" y="641" fill="#5f6b66" font-size="17" text-anchor="start" font-weight="400">seattleslopeandwall.com/field-notes/seattle-retaining-wall-permit-times-and-costs/</text>
+<path d="M330 160V544" stroke="#c8cec8"/>
+<text x="60" y="189" fill="#17231f" font-size="24" text-anchor="start" font-weight="700">Central Area</text>
+<rect x="330" y="166" width="600" height="30" rx="4" fill="#007a5e"/>
+<text x="942" y="189" fill="#17231f" font-size="23" text-anchor="start" font-weight="700">228 days</text>
+<text x="1068" y="189" fill="#5f6b66" font-size="20" text-anchor="start" font-weight="400">n = 26</text>
+<text x="60" y="233" fill="#17231f" font-size="24" text-anchor="start" font-weight="700">Rainier Valley</text>
+<rect x="330" y="210" width="536.842" height="30" rx="4" fill="#007a5e"/>
+<text x="878.842" y="233" fill="#17231f" font-size="23" text-anchor="start" font-weight="700">204 days</text>
+<text x="1004.84" y="233" fill="#5f6b66" font-size="20" text-anchor="start" font-weight="400">n = 33</text>
+<text x="60" y="277" fill="#17231f" font-size="24" text-anchor="start" font-weight="700">Queen Anne</text>
+<rect x="330" y="254" width="413.158" height="30" rx="4" fill="#007a5e"/>
+<text x="755.158" y="277" fill="#17231f" font-size="23" text-anchor="start" font-weight="700">157 days</text>
+<text x="881.158" y="277" fill="#5f6b66" font-size="20" text-anchor="start" font-weight="400">n = 45</text>
+<text x="60" y="321" fill="#17231f" font-size="24" text-anchor="start" font-weight="700">Magnolia</text>
+<rect x="330" y="298" width="386.842" height="30" rx="4" fill="#007a5e"/>
+<text x="728.842" y="321" fill="#17231f" font-size="23" text-anchor="start" font-weight="700">147 days</text>
+<text x="854.842" y="321" fill="#5f6b66" font-size="20" text-anchor="start" font-weight="400">n = 27</text>
+<text x="60" y="365" fill="#17231f" font-size="24" text-anchor="start" font-weight="700">West Seattle</text>
+<rect x="330" y="342" width="326.316" height="30" rx="4" fill="#007a5e"/>
+<text x="668.316" y="365" fill="#17231f" font-size="23" text-anchor="start" font-weight="700">124 days</text>
+<text x="794.316" y="365" fill="#5f6b66" font-size="20" text-anchor="start" font-weight="400">n = 27</text>
+<text x="60" y="409" fill="#17231f" font-size="24" text-anchor="start" font-weight="700">North Central</text>
+<rect x="330" y="386" width="305.263" height="30" rx="4" fill="#007a5e"/>
+<text x="647.263" y="409" fill="#17231f" font-size="23" text-anchor="start" font-weight="700">116 days</text>
+<text x="773.263" y="409" fill="#5f6b66" font-size="20" text-anchor="start" font-weight="400">n = 31</text>
+<text x="60" y="453" fill="#17231f" font-size="24" text-anchor="start" font-weight="700">Capitol Hill</text>
+<rect x="330" y="430" width="268.421" height="30" rx="4" fill="#007a5e"/>
+<text x="610.421" y="453" fill="#17231f" font-size="23" text-anchor="start" font-weight="700">102 days</text>
+<text x="736.421" y="453" fill="#5f6b66" font-size="20" text-anchor="start" font-weight="400">n = 30</text>
+<text x="60" y="497" fill="#17231f" font-size="24" text-anchor="start" font-weight="700">Northeast</text>
+<rect x="330" y="474" width="218.421" height="30" rx="4" fill="#007a5e"/>
+<text x="560.421" y="497" fill="#17231f" font-size="23" text-anchor="start" font-weight="700">83 days</text>
+<text x="672.921" y="497" fill="#5f6b66" font-size="20" text-anchor="start" font-weight="400">n = 27</text>
+<text x="60" y="541" fill="#17231f" font-size="24" text-anchor="start" font-weight="700">Other areas</text>
+<rect x="330" y="518" width="465.789" height="30" rx="4" fill="#5f6b66"/>
+<text x="807.789" y="541" fill="#17231f" font-size="23" text-anchor="start" font-weight="700">177 days</text>
+<text x="933.789" y="541" fill="#5f6b66" font-size="20" text-anchor="start" font-weight="400">n = 73</text>
+</svg>

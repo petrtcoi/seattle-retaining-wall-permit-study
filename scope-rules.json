@@ -1,0 +1,128 @@
+{
+  "source_start": "2016-01-01",
+  "source_keywords": [
+    "RETAINING",
+    "ROCKER",
+    "ECOLOGY BLOCK",
+    "ECO BLOCK",
+    "ECO-BLOCK",
+    "SEGMENTAL",
+    "GABION",
+    "BULKHEAD",
+    "SLOPE",
+    "LANDSLIDE",
+    "SLIDE",
+    "SOLDIER PILE",
+    "SHORING",
+    "SOIL NAIL",
+    "TIEBACK",
+    "TIE-BACK",
+    "TIE BACK",
+    "WALL"
+  ],
+  "windows": {
+    "issued": [
+      "2021-01-01",
+      "2026-12-01"
+    ],
+    "applied": [
+      "2021-01-01",
+      "2026-12-01"
+    ],
+    "last_24_months": [
+      "2024-12-01",
+      "2026-12-01"
+    ]
+  },
+  "patterns": {
+    "wall": "retaining wall|rockery|rockeries|ecology block|eco[- ]?block|segmental (?:block |retaining )?wall|gabion|slope stabiliz|stabiliz\\w* (?:the )?(?:steep )?slope|landslide|slide repair|soldier pile\\b[^.]*\\bwall|soil nail",
+    "build": "\\b(?:new|construct (?:a |an )?(?:new )?)(?:single[- ]family|one[- ]family|two[- ]family|townhouse|rowhouse|apartment|duplex)|establish use|\\bd?adu\\b|detached accessory dwelling|accessory dwelling|addition(?:s)? (?:to|and)|construct addition|\\bgarage\\b|carport|second story|dormer|substantial alteration|mixed[- ]use|tiny home|encampment|\\bpier\\b|marina|school|hospital|church|parking structure",
+    "site": "driveway|patio|stair|steps|fence|deck|landscap|paving|pavers|drain|grading|site ?work|site improvement|sewer|walkway|path|terrac|planter|curb|sidewalk|parking pad",
+    "marine": "\\b(?:bulkheads?|seawalls?)\\b",
+    "marine_wall_exception": "retaining wall|rockery|rockeries",
+    "repair": "repair|replace|replacement|rebuild|reconstruct|existing",
+    "no_plan_review": "\\bSTFI\\b|subject to field inspection",
+    "address": "\\b\\d{2,5}\\s+(?:[NSEW]{1,2}\\s+)?[A-Z0-9][A-Za-z0-9]*\\s+(?:ST|STREET|AVE|AVENUE|PL|PLACE|WAY|DR|DRIVE|RD|ROAD|CT|COURT|LN|LANE|BLVD|TER|TERRACE)\\b",
+    "extended_address": "\\b\\d{2,5}(?:-\\d{2,5})?\\s+(?:[NSEW]{1,2}\\.?\\s+)?[A-Z0-9][\\w'\u2019.-]*(?:[ \\t]+[A-Z0-9][\\w'\u2019.-]*){0,2}[ \\t]+(?:STREET|ST|AVENUE|AVE|PLACE|PL|WAY|DRIVE|DR|ROAD|RD|COURT|CT|LANE|LN|BOULEVARD|BLVD|TERRACE|TER|CIRCLE|CIR|PARKWAY|PKWY)\\b(?:\\.?[ \\t]+(?:NW|NE|SW|SE|N|S|E|W)\\b)?",
+    "parcel": "\\b(?:parcel(?:\\s+(?:number|no\\.?|id))?|APN)\\s*[:#]?\\s*\\d{8,14}\\b",
+    "linked_review": "\\b(?:review(?:ed|s|ing)?|process(?:ed|es|ing)?|routing|routed)\\b[^.!?\\n]{0,115}\\b(?:under|together|with|as|on)\\b|\\b(?:PASV and reviews|reviews only)\\s+under\\b",
+    "permit_reference": "\\b\\d{7}(?:-[A-Z]{2})?\\b",
+    "personal_residence_name": "\\([A-Z][A-Za-z\u2019\\x27-]+(?: [A-Z][A-Za-z\u2019\\x27-]+){0,2} Residence\\)"
+  },
+  "materials_ordered": {
+    "blocks": "\\b(?:segmental|CMU|SRW|ecology[- ]?blocks?|eco[- ]?blocks?|modular blocks?|concrete blocks?|block (?:retaining )?walls?)\\b",
+    "engineered": "\\b(?:concrete|soldier[ -]piles?|(?:pin|driven|push)[ -](?:piles?|piers?)|piles? and lagging|tie[- ]?backs?|anchor(?:s|age)?|helical(?:[ -](?:piers?|piles?))?|soil[ -]nails?|micropiles?|drilled[ -]piers?)\\b",
+    "rockery": "\\b(?:rockery|rockeries)\\b"
+  },
+  "building_permit_types": [
+    "New",
+    "Demolition"
+  ],
+  "building_mapped_types": [
+    "Demolition"
+  ],
+  "included_scopes": [
+    "wall-only",
+    "wall-plus-site"
+  ],
+  "main_permit_class": "Single Family/Duplex",
+  "canceled_statuses": [
+    "Canceled",
+    "Withdrawn"
+  ],
+  "minimum_group_size": 20,
+  "minimum_cost_usd": 1000,
+  "manual_check_above_usd": 500000,
+  "rounding_multiple_usd": 5000,
+  "rounding_exact_usd": 10000,
+  "no_review_cycles": 0,
+  "review_cycle_bands": [
+    [
+      0,
+      1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      5,
+      null
+    ]
+  ],
+  "identity_tolerance_days": 1,
+  "public_omit": [
+    "development_site",
+    "originaladdress1",
+    "latitude",
+    "longitude",
+    "location1",
+    "contractorcompanyname",
+    "originalzip"
+  ],
+  "address_replacement": "[address removed]",
+  "parcel_replacement": "[parcel identifier removed]",
+  "eca_buffer_metres": [
+    0,
+    15,
+    30
+  ],
+  "eca_crs": "EPSG:32610",
+  "eca_cache_max_age_days": 30,
+  "portal_seed": 20261209,
+  "portal_outside_sample": 60,
+  "portal_hidden_field_stop": 10,
+  "license_version": "4.0",
+  "descriptions_with_personal_name": [
+    "6920870-CN"
+  ],
+  "redact_source_address": true
+}

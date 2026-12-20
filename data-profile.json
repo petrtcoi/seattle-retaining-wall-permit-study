@@ -1,0 +1,2642 @@
+{
+  "applications": {
+    "by_application_year": {
+      "2021": {
+        "canceled-withdrawn": 9,
+        "issued": 58,
+        "issued_share": 0.8529411764705882,
+        "n": 68,
+        "open": 1
+      },
+      "2022": {
+        "canceled-withdrawn": 5,
+        "issued": 58,
+        "issued_share": 0.8787878787878788,
+        "n": 66,
+        "open": 3
+      },
+      "2023": {
+        "canceled-withdrawn": 2,
+        "issued": 58,
+        "issued_share": 0.8285714285714286,
+        "n": 70,
+        "open": 10
+      },
+      "2024": {
+        "canceled-withdrawn": 0,
+        "issued": 50,
+        "issued_share": 0.8064516129032258,
+        "n": 62,
+        "open": 12
+      },
+      "2025": {
+        "canceled-withdrawn": 0,
+        "issued": 33,
+        "issued_share": 0.7021276595744681,
+        "n": 47,
+        "open": 14
+      },
+      "2026": {
+        "canceled-withdrawn": 2,
+        "issued": 33,
+        "issued_share": 0.5238095238095238,
+        "n": 63,
+        "open": 28
+      }
+    },
+    "open_age_days": {
+      "median": 521.0,
+      "n": 68,
+      "p90": 1296,
+      "small_sample": false
+    },
+    "open_statuses": {
+      "Additional Info Requested": 1,
+      "Application Completed": 5,
+      "Awaiting Information": 2,
+      "Corrections Required": 55,
+      "Corrections Submitted": 1,
+      "Ready for Issuance": 1,
+      "Reviews In Process": 3
+    }
+  },
+  "cost": {
+    "all": {
+      "exact_n": 26,
+      "exact_share": 0.08253968253968254,
+      "median": 25000,
+      "multiple_n": 225,
+      "multiple_share": 0.7142857142857143,
+      "n": 315,
+      "p25": 12000,
+      "p75": 50000,
+      "p90": 100000,
+      "small_sample": false
+    },
+    "by_area": {
+      "Capitol Hill": {
+        "exact_n": 5,
+        "exact_share": 0.16666666666666666,
+        "median": 24000,
+        "multiple_n": 25,
+        "multiple_share": 0.8333333333333334,
+        "n": 30,
+        "p25": 10000,
+        "p75": 75000,
+        "p90": 100000,
+        "small_sample": false
+      },
+      "Central Area": {
+        "exact_n": 2,
+        "exact_share": 0.07692307692307693,
+        "median": 24000,
+        "multiple_n": 15,
+        "multiple_share": 0.5769230769230769,
+        "n": 26,
+        "p25": 12000,
+        "p75": 35000,
+        "p90": 70000,
+        "small_sample": false
+      },
+      "Magnolia": {
+        "exact_n": 2,
+        "exact_share": 0.07692307692307693,
+        "median": 25000,
+        "multiple_n": 17,
+        "multiple_share": 0.6538461538461539,
+        "n": 26,
+        "p25": 10793,
+        "p75": 50000,
+        "p90": 75000,
+        "small_sample": false
+      },
+      "North Central": {
+        "exact_n": 1,
+        "exact_share": 0.03225806451612903,
+        "median": 26500,
+        "multiple_n": 16,
+        "multiple_share": 0.5161290322580645,
+        "n": 31,
+        "p25": 12000,
+        "p75": 40052,
+        "p90": 60000,
+        "small_sample": false
+      },
+      "Northeast": {
+        "exact_n": 0,
+        "exact_share": 0.0,
+        "median": 20000,
+        "multiple_n": 16,
+        "multiple_share": 0.5925925925925926,
+        "n": 27,
+        "p25": 13594,
+        "p75": 40000,
+        "p90": 200000,
+        "small_sample": false
+      },
+      "Other areas": {
+        "exact_n": 9,
+        "exact_share": 0.125,
+        "median": 20000,
+        "multiple_n": 55,
+        "multiple_share": 0.7638888888888888,
+        "n": 72,
+        "p25": 10000,
+        "p75": 50000,
+        "p90": 125000,
+        "small_sample": false
+      },
+      "Queen Anne": {
+        "exact_n": 2,
+        "exact_share": 0.046511627906976744,
+        "median": 30000,
+        "multiple_n": 37,
+        "multiple_share": 0.8604651162790697,
+        "n": 43,
+        "p25": 15000,
+        "p75": 50000,
+        "p90": 60000,
+        "small_sample": false
+      },
+      "Rainier Valley": {
+        "exact_n": 3,
+        "exact_share": 0.09090909090909091,
+        "median": 30000,
+        "multiple_n": 24,
+        "multiple_share": 0.7272727272727273,
+        "n": 33,
+        "p25": 10000,
+        "p75": 61863,
+        "p90": 100000,
+        "small_sample": false
+      },
+      "West Seattle": {
+        "exact_n": 2,
+        "exact_share": 0.07407407407407407,
+        "median": 40000,
+        "multiple_n": 20,
+        "multiple_share": 0.7407407407407407,
+        "n": 27,
+        "p25": 10000,
+        "p75": 50000,
+        "p90": 115000,
+        "small_sample": false
+      }
+    },
+    "by_eca_point": {
+      "inside": {
+        "exact_n": 7,
+        "exact_share": 0.09210526315789473,
+        "median": 20000,
+        "multiple_n": 55,
+        "multiple_share": 0.7236842105263158,
+        "n": 76,
+        "p25": 10000,
+        "p75": 48000,
+        "p90": 135000,
+        "small_sample": false
+      },
+      "outside": {
+        "exact_n": 19,
+        "exact_share": 0.0794979079497908,
+        "median": 26500,
+        "multiple_n": 170,
+        "multiple_share": 0.7112970711297071,
+        "n": 239,
+        "p25": 13594,
+        "p75": 50000,
+        "p90": 100000,
+        "small_sample": false
+      },
+      "unknown": {
+        "n": 0,
+        "small_sample": true
+      }
+    },
+    "by_issue_year": {
+      "2021": {
+        "exact_n": 5,
+        "exact_share": 0.1,
+        "median": 15000,
+        "multiple_n": 32,
+        "multiple_share": 0.64,
+        "n": 50,
+        "p25": 8000,
+        "p75": 30000,
+        "p90": 56000,
+        "small_sample": false
+      },
+      "2022": {
+        "exact_n": 6,
+        "exact_share": 0.10909090909090909,
+        "median": 25000,
+        "multiple_n": 41,
+        "multiple_share": 0.7454545454545455,
+        "n": 55,
+        "p25": 13594,
+        "p75": 50000,
+        "p90": 100000,
+        "small_sample": false
+      },
+      "2023": {
+        "exact_n": 4,
+        "exact_share": 0.06349206349206349,
+        "median": 30000,
+        "multiple_n": 42,
+        "multiple_share": 0.6666666666666666,
+        "n": 63,
+        "p25": 13700,
+        "p75": 53500,
+        "p90": 90000,
+        "small_sample": false
+      },
+      "2024": {
+        "exact_n": 6,
+        "exact_share": 0.10344827586206896,
+        "median": 20000,
+        "multiple_n": 42,
+        "multiple_share": 0.7241379310344828,
+        "n": 58,
+        "p25": 10000,
+        "p75": 50000,
+        "p90": 100000,
+        "small_sample": false
+      },
+      "2025": {
+        "exact_n": 3,
+        "exact_share": 0.07142857142857142,
+        "median": 25000,
+        "multiple_n": 33,
+        "multiple_share": 0.7857142857142857,
+        "n": 42,
+        "p25": 15000,
+        "p75": 50000,
+        "p90": 75000,
+        "small_sample": false
+      },
+      "2026": {
+        "exact_n": 2,
+        "exact_share": 0.0425531914893617,
+        "median": 45000,
+        "multiple_n": 35,
+        "multiple_share": 0.7446808510638298,
+        "n": 47,
+        "p25": 20000,
+        "p75": 70000,
+        "p90": 140000,
+        "small_sample": false
+      }
+    },
+    "by_material": {
+      "blocks": {
+        "n": 8,
+        "small_sample": true
+      },
+      "engineered": {
+        "exact_n": 1,
+        "exact_share": 0.037037037037037035,
+        "median": 35000,
+        "multiple_n": 19,
+        "multiple_share": 0.7037037037037037,
+        "n": 27,
+        "p25": 20000,
+        "p75": 90000,
+        "p90": 140000,
+        "small_sample": false
+      },
+      "rockery": {
+        "exact_n": 2,
+        "exact_share": 0.07407407407407407,
+        "median": 25000,
+        "multiple_n": 20,
+        "multiple_share": 0.7407407407407407,
+        "n": 27,
+        "p25": 10000,
+        "p75": 40000,
+        "p90": 82100,
+        "small_sample": false
+      },
+      "unspecified": {
+        "exact_n": 23,
+        "exact_share": 0.09090909090909091,
+        "median": 25000,
+        "multiple_n": 184,
+        "multiple_share": 0.7272727272727273,
+        "n": 253,
+        "p25": 12000,
+        "p75": 50000,
+        "p90": 100000,
+        "small_sample": false
+      }
+    },
+    "by_repair_or_new": {
+      "new": {
+        "exact_n": 17,
+        "exact_share": 0.096045197740113,
+        "median": 30000,
+        "multiple_n": 143,
+        "multiple_share": 0.807909604519774,
+        "n": 177,
+        "p25": 15000,
+        "p75": 50000,
+        "p90": 100000,
+        "small_sample": false
+      },
+      "repair-or-replacement": {
+        "exact_n": 9,
+        "exact_share": 0.06521739130434782,
+        "median": 22000,
+        "multiple_n": 82,
+        "multiple_share": 0.5942028985507246,
+        "n": 138,
+        "p25": 10000,
+        "p75": 50000,
+        "p90": 90000,
+        "small_sample": false
+      }
+    },
+    "by_scope": {
+      "wall-only": {
+        "exact_n": 10,
+        "exact_share": 0.056818181818181816,
+        "median": 20000,
+        "multiple_n": 109,
+        "multiple_share": 0.6193181818181818,
+        "n": 176,
+        "p25": 12000,
+        "p75": 40000,
+        "p90": 90650,
+        "small_sample": false
+      },
+      "wall-plus-site": {
+        "exact_n": 16,
+        "exact_share": 0.11510791366906475,
+        "median": 35000,
+        "multiple_n": 116,
+        "multiple_share": 0.8345323741007195,
+        "n": 139,
+        "p25": 15000,
+        "p75": 56000,
+        "p90": 100000,
+        "small_sample": false
+      }
+    },
+    "last_24_months": {
+      "exact_n": 5,
+      "exact_share": 0.05434782608695652,
+      "median": 35000,
+      "multiple_n": 70,
+      "multiple_share": 0.7608695652173914,
+      "n": 92,
+      "p25": 15400,
+      "p75": 50000,
+      "p90": 125000,
+      "small_sample": false
+    }
+  },
+  "linked_permit_sensitivity": {
+    "cost": {
+      "exact_n": 26,
+      "exact_share": 0.08414239482200647,
+      "median": 25000,
+      "multiple_n": 222,
+      "multiple_share": 0.7184466019417476,
+      "n": 309,
+      "p25": 12650,
+      "p75": 50000,
+      "p90": 100000,
+      "small_sample": false
+    },
+    "groups": [
+      [
+        "6773697-CN",
+        "6773703-CN",
+        "6774154-CN"
+      ],
+      [
+        "6923256-CN",
+        "6923260-CN"
+      ],
+      [
+        "6982891-CN",
+        "6983899-CN"
+      ],
+      [
+        "6992579-CN",
+        "6992583-CN"
+      ],
+      [
+        "7052534-CN",
+        "7067784-CN"
+      ]
+    ],
+    "permits_in_groups": 11,
+    "timing": {
+      "corrections": {
+        "applicant_days_sum": 48062,
+        "applicant_share_of_review_days": 0.6527679687075569,
+        "combined_days_sum": 73628,
+        "paired_n": 291,
+        "permit_applicant_shares": {
+          "median": 0.5236599925382415,
+          "n": 290,
+          "p90": 0.8156521739130435,
+          "small_sample": false
+        },
+        "reported_n": 302,
+        "zero_n": 32,
+        "zero_share": 0.10596026490066225
+      },
+      "days_applicant": {
+        "median": 69.0,
+        "n": 302,
+        "p90": 396,
+        "small_sample": false
+      },
+      "days_city": {
+        "median": 67,
+        "n": 303,
+        "p90": 142,
+        "small_sample": false
+      },
+      "days_initial_review": {
+        "median": 24.0,
+        "n": 302,
+        "p90": 44,
+        "small_sample": false
+      },
+      "days_issue_tail": {
+        "median": 1,
+        "n": 303,
+        "p90": 18,
+        "small_sample": false
+      },
+      "days_total": {
+        "median": 142,
+        "n": 313,
+        "p90": 587,
+        "small_sample": false
+      },
+      "permits": 314,
+      "review_cycles": {
+        "median": 3.0,
+        "n": 314,
+        "p90": 5,
+        "small_sample": false
+      }
+    }
+  },
+  "quality": {
+    "all_days_total_including_negative": {
+      "median": 143.0,
+      "n": 320,
+      "p90": 587,
+      "small_sample": false
+    },
+    "area_counts_before_pooling": {
+      "Ballard": 14,
+      "Beacon Hill": 11,
+      "Capitol Hill": 30,
+      "Central Area": 26,
+      "Delridge": 7,
+      "Interbay": 1,
+      "Lake City": 12,
+      "Magnolia": 27,
+      "North Central": 31,
+      "Northeast": 27,
+      "Northgate": 6,
+      "Northwest": 15,
+      "Queen Anne": 46,
+      "Rainier Valley": 33,
+      "Seward Park": 4,
+      "University District": 3,
+      "West Seattle": 27
+    },
+    "building_projects_applied": 96,
+    "building_projects_issued": 82,
+    "cost_excluded_records": {
+      "6757008-CN": "manual exclusion",
+      "6917387-CN": "below minimum",
+      "7018832-CN": "below minimum",
+      "7034018-CN": "below minimum",
+      "7144915-CN": "below minimum"
+    },
+    "cost_exclusions": {
+      "below minimum": 4,
+      "manual exclusion": 1
+    },
+    "cost_review_records": {
+      "6757008-CN": "Excluded: parking lot and billboard removal dominate the valuation",
+      "6917387-CN": "Below threshold; confirmed declared amount",
+      "7018832-CN": "Below threshold; confirmed declared amount",
+      "7034018-CN": "Below threshold; confirmed declared amount",
+      "7040296-CN": "Retained: listed wall replacement and related accessibility site work",
+      "7129306-CN": "Retained: emergency retaining walls, piles and tiebacks for slope stabilization",
+      "7144915-CN": "Below threshold; confirmed declared amount"
+    },
+    "descriptions_with_address_removed": 44,
+    "identity_checked_n": 326,
+    "identity_violations_days": {
+      "6738793-CN": 2,
+      "6752112-CN": 2,
+      "6771408-CN": 2,
+      "6790504-CN": 2,
+      "6808108-CN": 2,
+      "6811803-CN": 2,
+      "6815018-CN": 2,
+      "6824061-CN": 2,
+      "6831787-GR": 2,
+      "6835302-CN": 2,
+      "6838457-CN": 2,
+      "6845348-CN": 2,
+      "6861578-CN": 2,
+      "6869036-CN": 2,
+      "6869599-CN": 2,
+      "6872762-CN": 2,
+      "6875871-CN": 2,
+      "6876494-CN": 2,
+      "6884749-CN": 2,
+      "6909368-CN": 2,
+      "6917270-CN": -8,
+      "6922107-CN": 2,
+      "6940585-CN": 2,
+      "6952336-CN": 2,
+      "6958588-CN": 2,
+      "6964103-CN": 2,
+      "6972077-CN": 2,
+      "6972082-CN": 2,
+      "6979699-CN": 2,
+      "6980812-CN": 2,
+      "7033003-CN": 2,
+      "7043071-CN": 2,
+      "7044414-CN": 2,
+      "7052534-CN": 2,
+      "7062388-CN": 2,
+      "7069534-CN": 2,
+      "7127492-CN": 2,
+      "7158061-CN": 2
+    },
+    "linked_groups": 5,
+    "material_changes": 9,
+    "missing_any_identity_field": 24,
+    "missing_applied_date": 0,
+    "missing_time_fields": {
+      "days_applicant": 12,
+      "days_city": 11,
+      "days_initial_review": 12,
+      "days_issue_tail": 11,
+      "days_total": 0,
+      "review_cycles": 0
+    },
+    "negative_elapsed_days": {
+      "6917270-CN": -7
+    },
+    "repair_changes": 91,
+    "reviewed_application_window": 510,
+    "reviewed_candidates": 555,
+    "reviewed_issue_window": 438,
+    "scope_changes": 88,
+    "scope_transitions": {
+      "building-project -> not-wall": 2,
+      "building-project -> wall-only": 14,
+      "building-project -> wall-plus-site": 10,
+      "wall-only -> building-project": 31,
+      "wall-only -> not-wall": 4,
+      "wall-only -> wall-plus-site": 14,
+      "wall-plus-site -> building-project": 7,
+      "wall-plus-site -> not-wall": 3,
+      "wall-plus-site -> wall-only": 3
+    },
+    "source_rows": 2797
+  },
+  "study": {
+    "collected_from": "2026-12-09T08:56:56Z",
+    "collected_to": "2026-12-09T08:57:03Z",
+    "dataset": "76t5-zqzr",
+    "display": {
+      "chart_height": 675,
+      "chart_width": 1200,
+      "city_addition_alteration_current_p75_days": 64,
+      "city_addition_alteration_goal_days": 30,
+      "city_addition_alteration_goal_percentile": 75,
+      "published_on": "2026-12-09"
+    },
+    "eca_buffers_metres": [
+      0,
+      15,
+      30
+    ],
+    "external_sources": [
+      {
+        "checkedAt": "2026-12-09",
+        "id": "permits",
+        "label": "SDCI Building Permits",
+        "publisher": "City of Seattle",
+        "url": "https://data.seattle.gov/Built-Environment/Building-Permits/76t5-zqzr/about_data"
+      },
+      {
+        "checkedAt": "2026-12-09",
+        "id": "dictionary",
+        "label": "SDCI Building Permits field dictionary",
+        "publisher": "City of Seattle",
+        "url": "https://data.seattle.gov/api/views/76t5-zqzr.json"
+      },
+      {
+        "checkedAt": "2026-12-09",
+        "id": "walls",
+        "label": "Retaining Walls & Rockeries",
+        "publisher": "Seattle Department of Construction and Inspections",
+        "url": "https://www.seattle.gov/construction-and-inspections/permits/common-projects/retaining-walls-and-rockeries"
+      },
+      {
+        "checkedAt": "2026-12-09",
+        "id": "performance",
+        "label": "Construction Permit Performance",
+        "publisher": "Seattle Department of Construction and Inspections",
+        "url": "https://www.seattle.gov/construction-and-inspections/about-us/construction-permit-performance"
+      },
+      {
+        "checkedAt": "2026-12-09",
+        "id": "terms",
+        "label": "Seattle Open Data terms of use",
+        "publisher": "City of Seattle",
+        "url": "https://data.seattle.gov/stories/s/Terms-of-Use/6ukr-wvup/"
+      },
+      {
+        "checkedAt": "2026-12-09",
+        "id": "license",
+        "label": "Creative Commons Attribution International license",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "checkedAt": "2026-12-09",
+        "id": "steep-slope",
+        "label": "ECA: Steep Slope",
+        "publisher": "Seattle GIS",
+        "url": "https://services.arcgis.com/ZOyb2t4B0UYuYNYH/arcgis/rest/services/Environmentally_Critical_Areas_Steep_Slope/FeatureServer/9"
+      },
+      {
+        "checkedAt": "2026-12-09",
+        "id": "potential-slide",
+        "label": "ECA: Potential Slide Areas",
+        "publisher": "Seattle GIS",
+        "url": "https://services.arcgis.com/ZOyb2t4B0UYuYNYH/arcgis/rest/services/Environmentally_Critical_Areas_Potential_Slide_Areas/FeatureServer/7"
+      },
+      {
+        "checkedAt": "2026-12-09",
+        "id": "known-slide-areas",
+        "label": "ECA: Known Slide (Affected Property)",
+        "publisher": "Seattle GIS",
+        "url": "https://services.arcgis.com/ZOyb2t4B0UYuYNYH/arcgis/rest/services/Environmentally_Critical_Areas_Known_Slides/FeatureServer/1"
+      },
+      {
+        "checkedAt": "2026-12-09",
+        "id": "neighborhoods",
+        "label": "Seattle large neighborhood areas (L_HOOD)",
+        "publisher": "Seattle GIS",
+        "url": "https://services.arcgis.com/ZOyb2t4B0UYuYNYH/arcgis/rest/services/nma_nhoods_sub/FeatureServer/0"
+      }
+    ],
+    "license_version": "4.0",
+    "min_cost_usd": 1000,
+    "minimum_group_size": 20,
+    "portal": {
+      "attempted": 40,
+      "checked_at_utc": "2026-12-09T10:11Z",
+      "eligible_issued_and_open": 388,
+      "first_attempt": {
+        "attempted": 10,
+        "not_accessible": 10,
+        "note": "automated requests on 2026-12-09 around 09:10 UTC received a Cloudflare challenge"
+      },
+      "flagged_inside": 95,
+      "inside_visible": 20,
+      "inside_yes": 17,
+      "matched": 27,
+      "method": "Spot check, not a probability sample of all records. Applicant answer to the Portal question on environmentally critical areas, read in a regular browser session. Inside: random.Random(20261209).sample of 20 from the 95 flagged issued or open records. Outside: the same generator first drew 60 of 293 unflagged records; after sorting those 60 by permit number, the first 20 were checked, so the outside group leans toward older records (19 of 20 accepted applications dated 2020-2022). The Portal question covers every ECA category, so it does not measure how many parcels the address-point test misses; that needs parcel outlines tested against the same layers.",
+      "not_accessible": 1,
+      "outside_selection": "first 20 by permit number of a random sample of 60",
+      "outside_visible": 19,
+      "outside_yes": 9,
+      "seed": 20261209,
+      "visible": 39
+    },
+    "rounding_exact_usd": 10000,
+    "rounding_multiple_usd": 5000,
+    "rows_updated_at": "2026-12-09T02:19:28Z",
+    "windows": {
+      "applied": [
+        "2021-01-01",
+        "2026-12-01"
+      ],
+      "issued": [
+        "2021-01-01",
+        "2026-12-01"
+      ],
+      "last_24_months": [
+        "2024-12-01",
+        "2026-12-01"
+      ]
+    }
+  },
+  "timing": {
+    "all": {
+      "corrections": {
+        "applicant_days_sum": 48062,
+        "applicant_share_of_review_days": 0.6323032192708951,
+        "combined_days_sum": 76011,
+        "paired_n": 297,
+        "permit_applicant_shares": {
+          "median": 0.5159592529711375,
+          "n": 296,
+          "p90": 0.8156521739130435,
+          "small_sample": false
+        },
+        "reported_n": 308,
+        "zero_n": 38,
+        "zero_share": 0.12337662337662338
+      },
+      "days_applicant": {
+        "median": 67.5,
+        "n": 308,
+        "p90": 396,
+        "small_sample": false
+      },
+      "days_city": {
+        "median": 69,
+        "n": 309,
+        "p90": 145,
+        "small_sample": false
+      },
+      "days_initial_review": {
+        "median": 24.0,
+        "n": 308,
+        "p90": 47,
+        "small_sample": false
+      },
+      "days_issue_tail": {
+        "median": 1,
+        "n": 309,
+        "p90": 18,
+        "small_sample": false
+      },
+      "days_total": {
+        "median": 144,
+        "n": 319,
+        "p90": 589,
+        "small_sample": false
+      },
+      "permits": 320,
+      "review_cycles": {
+        "median": 3.0,
+        "n": 320,
+        "p90": 5,
+        "small_sample": false
+      }
+    },
+    "by_area": {
+      "Capitol Hill": {
+        "corrections": {
+          "applicant_days_sum": 2121,
+          "applicant_share_of_review_days": 0.3015353994882002,
+          "combined_days_sum": 7034,
+          "paired_n": 24,
+          "permit_applicant_shares": {
+            "median": 0.33171521035598706,
+            "n": 24,
+            "p90": 0.7130434782608696,
+            "small_sample": false
+          },
+          "reported_n": 28,
+          "zero_n": 7,
+          "zero_share": 0.25
+        },
+        "days_applicant": {
+          "median": 23.0,
+          "n": 28,
+          "p90": 245,
+          "small_sample": false
+        },
+        "days_city": {
+          "median": 69.0,
+          "n": 26,
+          "p90": 577,
+          "small_sample": false
+        },
+        "days_initial_review": {
+          "median": 26,
+          "n": 25,
+          "p90": 577,
+          "small_sample": false
+        },
+        "days_issue_tail": {
+          "median": 3.0,
+          "n": 26,
+          "p90": 30,
+          "small_sample": false
+        },
+        "days_total": {
+          "median": 102.0,
+          "n": 30,
+          "p90": 587,
+          "small_sample": false
+        },
+        "permits": 30,
+        "review_cycles": {
+          "median": 2.5,
+          "n": 30,
+          "p90": 4,
+          "small_sample": false
+        }
+      },
+      "Central Area": {
+        "corrections": {
+          "applicant_days_sum": 4384,
+          "applicant_share_of_review_days": 0.6756048697796271,
+          "combined_days_sum": 6489,
+          "paired_n": 24,
+          "permit_applicant_shares": {
+            "median": 0.6411649944258639,
+            "n": 24,
+            "p90": 0.8161668839634941,
+            "small_sample": false
+          },
+          "reported_n": 26,
+          "zero_n": 3,
+          "zero_share": 0.11538461538461539
+        },
+        "days_applicant": {
+          "median": 123.5,
+          "n": 26,
+          "p90": 474,
+          "small_sample": false
+        },
+        "days_city": {
+          "median": 87.0,
+          "n": 24,
+          "p90": 141,
+          "small_sample": false
+        },
+        "days_initial_review": {
+          "median": 25.0,
+          "n": 24,
+          "p90": 55,
+          "small_sample": false
+        },
+        "days_issue_tail": {
+          "median": 1.0,
+          "n": 24,
+          "p90": 38,
+          "small_sample": false
+        },
+        "days_total": {
+          "median": 228.0,
+          "n": 26,
+          "p90": 589,
+          "small_sample": false
+        },
+        "permits": 26,
+        "review_cycles": {
+          "median": 3.0,
+          "n": 26,
+          "p90": 4,
+          "small_sample": false
+        }
+      },
+      "Magnolia": {
+        "corrections": {
+          "applicant_days_sum": 2425,
+          "applicant_share_of_review_days": 0.5850422195416164,
+          "combined_days_sum": 4145,
+          "paired_n": 26,
+          "permit_applicant_shares": {
+            "median": 0.5116091954022988,
+            "n": 26,
+            "p90": 0.7006802721088435,
+            "small_sample": false
+          },
+          "reported_n": 26,
+          "zero_n": 2,
+          "zero_share": 0.07692307692307693
+        },
+        "days_applicant": {
+          "median": 75.5,
+          "n": 26,
+          "p90": 329,
+          "small_sample": false
+        },
+        "days_city": {
+          "median": 62,
+          "n": 27,
+          "p90": 109,
+          "small_sample": false
+        },
+        "days_initial_review": {
+          "median": 23,
+          "n": 27,
+          "p90": 38,
+          "small_sample": false
+        },
+        "days_issue_tail": {
+          "median": 1,
+          "n": 27,
+          "p90": 10,
+          "small_sample": false
+        },
+        "days_total": {
+          "median": 147,
+          "n": 27,
+          "p90": 368,
+          "small_sample": false
+        },
+        "permits": 27,
+        "review_cycles": {
+          "median": 3,
+          "n": 27,
+          "p90": 4,
+          "small_sample": false
+        }
+      },
+      "North Central": {
+        "corrections": {
+          "applicant_days_sum": 3620,
+          "applicant_share_of_review_days": 0.6403679462232443,
+          "combined_days_sum": 5653,
+          "paired_n": 28,
+          "permit_applicant_shares": {
+            "median": 0.5014273479874394,
+            "n": 28,
+            "p90": 0.7746478873239436,
+            "small_sample": false
+          },
+          "reported_n": 29,
+          "zero_n": 4,
+          "zero_share": 0.13793103448275862
+        },
+        "days_applicant": {
+          "median": 62,
+          "n": 29,
+          "p90": 272,
+          "small_sample": false
+        },
+        "days_city": {
+          "median": 60.5,
+          "n": 30,
+          "p90": 135,
+          "small_sample": false
+        },
+        "days_initial_review": {
+          "median": 23.0,
+          "n": 30,
+          "p90": 39,
+          "small_sample": false
+        },
+        "days_issue_tail": {
+          "median": 1.5,
+          "n": 30,
+          "p90": 12,
+          "small_sample": false
+        },
+        "days_total": {
+          "median": 116,
+          "n": 31,
+          "p90": 363,
+          "small_sample": false
+        },
+        "permits": 31,
+        "review_cycles": {
+          "median": 3,
+          "n": 31,
+          "p90": 5,
+          "small_sample": false
+        }
+      },
+      "Northeast": {
+        "corrections": {
+          "applicant_days_sum": 1983,
+          "applicant_share_of_review_days": 0.5543751747274253,
+          "combined_days_sum": 3577,
+          "paired_n": 23,
+          "permit_applicant_shares": {
+            "median": 0.37142857142857144,
+            "n": 23,
+            "p90": 0.7697841726618705,
+            "small_sample": false
+          },
+          "reported_n": 26,
+          "zero_n": 5,
+          "zero_share": 0.19230769230769232
+        },
+        "days_applicant": {
+          "median": 19.0,
+          "n": 26,
+          "p90": 229,
+          "small_sample": false
+        },
+        "days_city": {
+          "median": 48.0,
+          "n": 24,
+          "p90": 124,
+          "small_sample": false
+        },
+        "days_initial_review": {
+          "median": 23.5,
+          "n": 24,
+          "p90": 47,
+          "small_sample": false
+        },
+        "days_issue_tail": {
+          "median": 1.0,
+          "n": 24,
+          "p90": 6,
+          "small_sample": false
+        },
+        "days_total": {
+          "median": 83,
+          "n": 27,
+          "p90": 353,
+          "small_sample": false
+        },
+        "permits": 27,
+        "review_cycles": {
+          "median": 3,
+          "n": 27,
+          "p90": 4,
+          "small_sample": false
+        }
+      },
+      "Other areas": {
+        "corrections": {
+          "applicant_days_sum": 14084,
+          "applicant_share_of_review_days": 0.6655954631379962,
+          "combined_days_sum": 21160,
+          "paired_n": 69,
+          "permit_applicant_shares": {
+            "median": 0.5360824742268041,
+            "n": 69,
+            "p90": 0.8364779874213837,
+            "small_sample": false
+          },
+          "reported_n": 70,
+          "zero_n": 10,
+          "zero_share": 0.14285714285714285
+        },
+        "days_applicant": {
+          "median": 65.5,
+          "n": 70,
+          "p90": 589,
+          "small_sample": false
+        },
+        "days_city": {
+          "median": 73.5,
+          "n": 72,
+          "p90": 148,
+          "small_sample": false
+        },
+        "days_initial_review": {
+          "median": 25.5,
+          "n": 72,
+          "p90": 43,
+          "small_sample": false
+        },
+        "days_issue_tail": {
+          "median": 2.0,
+          "n": 72,
+          "p90": 8,
+          "small_sample": false
+        },
+        "days_total": {
+          "median": 177,
+          "n": 73,
+          "p90": 839,
+          "small_sample": false
+        },
+        "permits": 73,
+        "review_cycles": {
+          "median": 3,
+          "n": 73,
+          "p90": 5,
+          "small_sample": false
+        }
+      },
+      "Queen Anne": {
+        "corrections": {
+          "applicant_days_sum": 7265,
+          "applicant_share_of_review_days": 0.6438890366037402,
+          "combined_days_sum": 11283,
+          "paired_n": 44,
+          "permit_applicant_shares": {
+            "median": 0.4656084656084656,
+            "n": 43,
+            "p90": 0.8074712643678161,
+            "small_sample": false
+          },
+          "reported_n": 44,
+          "zero_n": 4,
+          "zero_share": 0.09090909090909091
+        },
+        "days_applicant": {
+          "median": 69.5,
+          "n": 44,
+          "p90": 448,
+          "small_sample": false
+        },
+        "days_city": {
+          "median": 74.0,
+          "n": 46,
+          "p90": 180,
+          "small_sample": false
+        },
+        "days_initial_review": {
+          "median": 24.0,
+          "n": 46,
+          "p90": 74,
+          "small_sample": false
+        },
+        "days_issue_tail": {
+          "median": 1.0,
+          "n": 46,
+          "p90": 16,
+          "small_sample": false
+        },
+        "days_total": {
+          "median": 157,
+          "n": 45,
+          "p90": 635,
+          "small_sample": false
+        },
+        "permits": 46,
+        "review_cycles": {
+          "median": 3.0,
+          "n": 46,
+          "p90": 5,
+          "small_sample": false
+        }
+      },
+      "Rainier Valley": {
+        "corrections": {
+          "applicant_days_sum": 4894,
+          "applicant_share_of_review_days": 0.6872630248560595,
+          "combined_days_sum": 7121,
+          "paired_n": 32,
+          "permit_applicant_shares": {
+            "median": 0.5217408234255749,
+            "n": 32,
+            "p90": 0.8161157024793388,
+            "small_sample": false
+          },
+          "reported_n": 32,
+          "zero_n": 3,
+          "zero_share": 0.09375
+        },
+        "days_applicant": {
+          "median": 92.5,
+          "n": 32,
+          "p90": 373,
+          "small_sample": false
+        },
+        "days_city": {
+          "median": 75,
+          "n": 33,
+          "p90": 120,
+          "small_sample": false
+        },
+        "days_initial_review": {
+          "median": 24,
+          "n": 33,
+          "p90": 40,
+          "small_sample": false
+        },
+        "days_issue_tail": {
+          "median": 2,
+          "n": 33,
+          "p90": 18,
+          "small_sample": false
+        },
+        "days_total": {
+          "median": 204,
+          "n": 33,
+          "p90": 506,
+          "small_sample": false
+        },
+        "permits": 33,
+        "review_cycles": {
+          "median": 3,
+          "n": 33,
+          "p90": 5,
+          "small_sample": false
+        }
+      },
+      "West Seattle": {
+        "corrections": {
+          "applicant_days_sum": 7286,
+          "applicant_share_of_review_days": 0.7630118336998638,
+          "combined_days_sum": 9549,
+          "paired_n": 27,
+          "permit_applicant_shares": {
+            "median": 0.5916955017301038,
+            "n": 27,
+            "p90": 0.8780236747297993,
+            "small_sample": false
+          },
+          "reported_n": 27,
+          "zero_n": 0,
+          "zero_share": 0.0
+        },
+        "days_applicant": {
+          "median": 69,
+          "n": 27,
+          "p90": 992,
+          "small_sample": false
+        },
+        "days_city": {
+          "median": 69,
+          "n": 27,
+          "p90": 196,
+          "small_sample": false
+        },
+        "days_initial_review": {
+          "median": 23,
+          "n": 27,
+          "p90": 42,
+          "small_sample": false
+        },
+        "days_issue_tail": {
+          "median": 2,
+          "n": 27,
+          "p90": 23,
+          "small_sample": false
+        },
+        "days_total": {
+          "median": 124,
+          "n": 27,
+          "p90": 1194,
+          "small_sample": false
+        },
+        "permits": 27,
+        "review_cycles": {
+          "median": 3,
+          "n": 27,
+          "p90": 7,
+          "small_sample": false
+        }
+      }
+    },
+    "by_issue_year": {
+      "2021": {
+        "corrections": {
+          "applicant_days_sum": 3650,
+          "applicant_share_of_review_days": 0.4049256711781673,
+          "combined_days_sum": 9014,
+          "paired_n": 45,
+          "permit_applicant_shares": {
+            "median": 0.2926829268292683,
+            "n": 45,
+            "p90": 0.7133757961783439,
+            "small_sample": false
+          },
+          "reported_n": 49,
+          "zero_n": 10,
+          "zero_share": 0.20408163265306123
+        },
+        "days_applicant": {
+          "median": 23,
+          "n": 49,
+          "p90": 227,
+          "small_sample": false
+        },
+        "days_city": {
+          "median": 87.0,
+          "n": 46,
+          "p90": 180,
+          "small_sample": false
+        },
+        "days_initial_review": {
+          "median": 31.5,
+          "n": 46,
+          "p90": 74,
+          "small_sample": false
+        },
+        "days_issue_tail": {
+          "median": 1.0,
+          "n": 46,
+          "p90": 10,
+          "small_sample": false
+        },
+        "days_total": {
+          "median": 114.5,
+          "n": 50,
+          "p90": 560,
+          "small_sample": false
+        },
+        "permits": 50,
+        "review_cycles": {
+          "median": 3.0,
+          "n": 50,
+          "p90": 4,
+          "small_sample": false
+        }
+      },
+      "2022": {
+        "corrections": {
+          "applicant_days_sum": 8061,
+          "applicant_share_of_review_days": 0.6230483846034935,
+          "combined_days_sum": 12938,
+          "paired_n": 53,
+          "permit_applicant_shares": {
+            "median": 0.5698461891643709,
+            "n": 52,
+            "p90": 0.7873563218390804,
+            "small_sample": false
+          },
+          "reported_n": 54,
+          "zero_n": 3,
+          "zero_share": 0.05555555555555555
+        },
+        "days_applicant": {
+          "median": 84.0,
+          "n": 54,
+          "p90": 396,
+          "small_sample": false
+        },
+        "days_city": {
+          "median": 73,
+          "n": 55,
+          "p90": 180,
+          "small_sample": false
+        },
+        "days_initial_review": {
+          "median": 24,
+          "n": 55,
+          "p90": 39,
+          "small_sample": false
+        },
+        "days_issue_tail": {
+          "median": 2,
+          "n": 55,
+          "p90": 18,
+          "small_sample": false
+        },
+        "days_total": {
+          "median": 163,
+          "n": 55,
+          "p90": 603,
+          "small_sample": false
+        },
+        "permits": 56,
+        "review_cycles": {
+          "median": 3.0,
+          "n": 56,
+          "p90": 5,
+          "small_sample": false
+        }
+      },
+      "2023": {
+        "corrections": {
+          "applicant_days_sum": 9648,
+          "applicant_share_of_review_days": 0.5984369184964644,
+          "combined_days_sum": 16122,
+          "paired_n": 60,
+          "permit_applicant_shares": {
+            "median": 0.48814127861089185,
+            "n": 60,
+            "p90": 0.8074712643678161,
+            "small_sample": false
+          },
+          "reported_n": 61,
+          "zero_n": 6,
+          "zero_share": 0.09836065573770492
+        },
+        "days_applicant": {
+          "median": 70,
+          "n": 61,
+          "p90": 373,
+          "small_sample": false
+        },
+        "days_city": {
+          "median": 73.5,
+          "n": 62,
+          "p90": 145,
+          "small_sample": false
+        },
+        "days_initial_review": {
+          "median": 25,
+          "n": 61,
+          "p90": 47,
+          "small_sample": false
+        },
+        "days_issue_tail": {
+          "median": 1.0,
+          "n": 62,
+          "p90": 11,
+          "small_sample": false
+        },
+        "days_total": {
+          "median": 160,
+          "n": 63,
+          "p90": 506,
+          "small_sample": false
+        },
+        "permits": 63,
+        "review_cycles": {
+          "median": 3,
+          "n": 63,
+          "p90": 5,
+          "small_sample": false
+        }
+      },
+      "2024": {
+        "corrections": {
+          "applicant_days_sum": 9899,
+          "applicant_share_of_review_days": 0.7200843820469921,
+          "combined_days_sum": 13747,
+          "paired_n": 53,
+          "permit_applicant_shares": {
+            "median": 0.5360824742268041,
+            "n": 53,
+            "p90": 0.8296460176991151,
+            "small_sample": false
+          },
+          "reported_n": 54,
+          "zero_n": 8,
+          "zero_share": 0.14814814814814814
+        },
+        "days_applicant": {
+          "median": 75.5,
+          "n": 54,
+          "p90": 375,
+          "small_sample": false
+        },
+        "days_city": {
+          "median": 57.5,
+          "n": 58,
+          "p90": 116,
+          "small_sample": false
+        },
+        "days_initial_review": {
+          "median": 21.0,
+          "n": 58,
+          "p90": 49,
+          "small_sample": false
+        },
+        "days_issue_tail": {
+          "median": 1.0,
+          "n": 58,
+          "p90": 30,
+          "small_sample": false
+        },
+        "days_total": {
+          "median": 147,
+          "n": 59,
+          "p90": 595,
+          "small_sample": false
+        },
+        "permits": 59,
+        "review_cycles": {
+          "median": 3,
+          "n": 59,
+          "p90": 5,
+          "small_sample": false
+        }
+      },
+      "2025": {
+        "corrections": {
+          "applicant_days_sum": 10255,
+          "applicant_share_of_review_days": 0.6826654240447344,
+          "combined_days_sum": 15022,
+          "paired_n": 41,
+          "permit_applicant_shares": {
+            "median": 0.5714285714285714,
+            "n": 41,
+            "p90": 0.835016835016835,
+            "small_sample": false
+          },
+          "reported_n": 41,
+          "zero_n": 4,
+          "zero_share": 0.0975609756097561
+        },
+        "days_applicant": {
+          "median": 100,
+          "n": 41,
+          "p90": 689,
+          "small_sample": false
+        },
+        "days_city": {
+          "median": 65.5,
+          "n": 42,
+          "p90": 237,
+          "small_sample": false
+        },
+        "days_initial_review": {
+          "median": 25.0,
+          "n": 42,
+          "p90": 47,
+          "small_sample": false
+        },
+        "days_issue_tail": {
+          "median": 2.0,
+          "n": 42,
+          "p90": 8,
+          "small_sample": false
+        },
+        "days_total": {
+          "median": 197.0,
+          "n": 42,
+          "p90": 763,
+          "small_sample": false
+        },
+        "permits": 42,
+        "review_cycles": {
+          "median": 3.0,
+          "n": 42,
+          "p90": 5,
+          "small_sample": false
+        }
+      },
+      "2026": {
+        "corrections": {
+          "applicant_days_sum": 6549,
+          "applicant_share_of_review_days": 0.7143324607329843,
+          "combined_days_sum": 9168,
+          "paired_n": 45,
+          "permit_applicant_shares": {
+            "median": 0.5274725274725275,
+            "n": 45,
+            "p90": 0.8267622461170848,
+            "small_sample": false
+          },
+          "reported_n": 49,
+          "zero_n": 7,
+          "zero_share": 0.14285714285714285
+        },
+        "days_applicant": {
+          "median": 49,
+          "n": 49,
+          "p90": 474,
+          "small_sample": false
+        },
+        "days_city": {
+          "median": 45.0,
+          "n": 46,
+          "p90": 99,
+          "small_sample": false
+        },
+        "days_initial_review": {
+          "median": 20.0,
+          "n": 46,
+          "p90": 34,
+          "small_sample": false
+        },
+        "days_issue_tail": {
+          "median": 2.0,
+          "n": 46,
+          "p90": 23,
+          "small_sample": false
+        },
+        "days_total": {
+          "median": 104.0,
+          "n": 50,
+          "p90": 555,
+          "small_sample": false
+        },
+        "permits": 50,
+        "review_cycles": {
+          "median": 3.0,
+          "n": 50,
+          "p90": 5,
+          "small_sample": false
+        }
+      }
+    },
+    "by_review_cycles": {
+      "0-1": {
+        "corrections": {
+          "applicant_days_sum": 0,
+          "applicant_share_of_review_days": 0.0,
+          "combined_days_sum": 6,
+          "paired_n": 1,
+          "permit_applicant_shares": {
+            "median": 0.0,
+            "n": 1,
+            "small_sample": true
+          },
+          "reported_n": 11,
+          "zero_n": 11,
+          "zero_share": 1.0
+        },
+        "days_applicant": {
+          "median": 0,
+          "n": 11,
+          "small_sample": true
+        },
+        "days_city": {
+          "median": 16,
+          "n": 13,
+          "small_sample": true
+        },
+        "days_initial_review": {
+          "median": 16,
+          "n": 13,
+          "small_sample": true
+        },
+        "days_issue_tail": {
+          "median": 0,
+          "n": 13,
+          "small_sample": true
+        },
+        "days_total": {
+          "median": 13,
+          "n": 23,
+          "p90": 31,
+          "small_sample": false
+        },
+        "permits": 23,
+        "review_cycles": {
+          "median": 1,
+          "n": 23,
+          "p90": 1,
+          "small_sample": false
+        }
+      },
+      "2": {
+        "corrections": {
+          "applicant_days_sum": 4069,
+          "applicant_share_of_review_days": 0.6229332516840171,
+          "combined_days_sum": 6532,
+          "paired_n": 67,
+          "permit_applicant_shares": {
+            "median": 0.28378378378378377,
+            "n": 67,
+            "p90": 0.7542857142857143,
+            "small_sample": false
+          },
+          "reported_n": 67,
+          "zero_n": 6,
+          "zero_share": 0.08955223880597014
+        },
+        "days_applicant": {
+          "median": 14,
+          "n": 67,
+          "p90": 132,
+          "small_sample": false
+        },
+        "days_city": {
+          "median": 31,
+          "n": 67,
+          "p90": 64,
+          "small_sample": false
+        },
+        "days_initial_review": {
+          "median": 20,
+          "n": 67,
+          "p90": 39,
+          "small_sample": false
+        },
+        "days_issue_tail": {
+          "median": 1,
+          "n": 67,
+          "p90": 14,
+          "small_sample": false
+        },
+        "days_total": {
+          "median": 56,
+          "n": 67,
+          "p90": 176,
+          "small_sample": false
+        },
+        "permits": 67,
+        "review_cycles": {
+          "median": 2,
+          "n": 67,
+          "p90": 2,
+          "small_sample": false
+        }
+      },
+      "3": {
+        "corrections": {
+          "applicant_days_sum": 11001,
+          "applicant_share_of_review_days": 0.6008848590779987,
+          "combined_days_sum": 18308,
+          "paired_n": 102,
+          "permit_applicant_shares": {
+            "median": 0.49470443349753696,
+            "n": 102,
+            "p90": 0.7809187279151943,
+            "small_sample": false
+          },
+          "reported_n": 102,
+          "zero_n": 1,
+          "zero_share": 0.00980392156862745
+        },
+        "days_applicant": {
+          "median": 59.5,
+          "n": 102,
+          "p90": 258,
+          "small_sample": false
+        },
+        "days_city": {
+          "median": 62.0,
+          "n": 102,
+          "p90": 118,
+          "small_sample": false
+        },
+        "days_initial_review": {
+          "median": 25.5,
+          "n": 102,
+          "p90": 43,
+          "small_sample": false
+        },
+        "days_issue_tail": {
+          "median": 2.0,
+          "n": 102,
+          "p90": 23,
+          "small_sample": false
+        },
+        "days_total": {
+          "median": 125.0,
+          "n": 102,
+          "p90": 372,
+          "small_sample": false
+        },
+        "permits": 102,
+        "review_cycles": {
+          "median": 3.0,
+          "n": 102,
+          "p90": 3,
+          "small_sample": false
+        }
+      },
+      "4": {
+        "corrections": {
+          "applicant_days_sum": 13264,
+          "applicant_share_of_review_days": 0.6762516569797083,
+          "combined_days_sum": 19614,
+          "paired_n": 65,
+          "permit_applicant_shares": {
+            "median": 0.6115702479338843,
+            "n": 65,
+            "p90": 0.8161157024793388,
+            "small_sample": false
+          },
+          "reported_n": 65,
+          "zero_n": 0,
+          "zero_share": 0.0
+        },
+        "days_applicant": {
+          "median": 135,
+          "n": 65,
+          "p90": 395,
+          "small_sample": false
+        },
+        "days_city": {
+          "median": 88,
+          "n": 65,
+          "p90": 142,
+          "small_sample": false
+        },
+        "days_initial_review": {
+          "median": 26,
+          "n": 65,
+          "p90": 45,
+          "small_sample": false
+        },
+        "days_issue_tail": {
+          "median": 1,
+          "n": 65,
+          "p90": 10,
+          "small_sample": false
+        },
+        "days_total": {
+          "median": 245,
+          "n": 65,
+          "p90": 578,
+          "small_sample": false
+        },
+        "permits": 65,
+        "review_cycles": {
+          "median": 4,
+          "n": 65,
+          "p90": 4,
+          "small_sample": false
+        }
+      },
+      "5+": {
+        "corrections": {
+          "applicant_days_sum": 19728,
+          "applicant_share_of_review_days": 0.731099911058405,
+          "combined_days_sum": 26984,
+          "paired_n": 43,
+          "permit_applicant_shares": {
+            "median": 0.718132854578097,
+            "n": 43,
+            "p90": 0.8931466470154753,
+            "small_sample": false
+          },
+          "reported_n": 43,
+          "zero_n": 0,
+          "zero_share": 0.0
+        },
+        "days_applicant": {
+          "median": 356,
+          "n": 43,
+          "p90": 1004,
+          "small_sample": false
+        },
+        "days_city": {
+          "median": 135,
+          "n": 43,
+          "p90": 229,
+          "small_sample": false
+        },
+        "days_initial_review": {
+          "median": 24.0,
+          "n": 42,
+          "p90": 41,
+          "small_sample": false
+        },
+        "days_issue_tail": {
+          "median": 3,
+          "n": 43,
+          "p90": 37,
+          "small_sample": false
+        },
+        "days_total": {
+          "median": 495,
+          "n": 43,
+          "p90": 1302,
+          "small_sample": false
+        },
+        "permits": 43,
+        "review_cycles": {
+          "median": 5,
+          "n": 43,
+          "p90": 7,
+          "small_sample": false
+        }
+      }
+    },
+    "by_scope": {
+      "wall-only": {
+        "corrections": {
+          "applicant_days_sum": 24473,
+          "applicant_share_of_review_days": 0.5770845123561592,
+          "combined_days_sum": 42408,
+          "paired_n": 168,
+          "permit_applicant_shares": {
+            "median": 0.4666666666666667,
+            "n": 167,
+            "p90": 0.7983870967741935,
+            "small_sample": false
+          },
+          "reported_n": 173,
+          "zero_n": 25,
+          "zero_share": 0.14450867052023122
+        },
+        "days_applicant": {
+          "median": 59,
+          "n": 173,
+          "p90": 352,
+          "small_sample": false
+        },
+        "days_city": {
+          "median": 70.5,
+          "n": 174,
+          "p90": 157,
+          "small_sample": false
+        },
+        "days_initial_review": {
+          "median": 25,
+          "n": 173,
+          "p90": 49,
+          "small_sample": false
+        },
+        "days_issue_tail": {
+          "median": 1.0,
+          "n": 174,
+          "p90": 16,
+          "small_sample": false
+        },
+        "days_total": {
+          "median": 138.0,
+          "n": 178,
+          "p90": 587,
+          "small_sample": false
+        },
+        "permits": 179,
+        "review_cycles": {
+          "median": 3,
+          "n": 179,
+          "p90": 5,
+          "small_sample": false
+        }
+      },
+      "wall-plus-site": {
+        "corrections": {
+          "applicant_days_sum": 23589,
+          "applicant_share_of_review_days": 0.7019908936702081,
+          "combined_days_sum": 33603,
+          "paired_n": 129,
+          "permit_applicant_shares": {
+            "median": 0.5614754098360656,
+            "n": 129,
+            "p90": 0.8288288288288288,
+            "small_sample": false
+          },
+          "reported_n": 135,
+          "zero_n": 13,
+          "zero_share": 0.0962962962962963
+        },
+        "days_applicant": {
+          "median": 82,
+          "n": 135,
+          "p90": 448,
+          "small_sample": false
+        },
+        "days_city": {
+          "median": 62,
+          "n": 135,
+          "p90": 142,
+          "small_sample": false
+        },
+        "days_initial_review": {
+          "median": 23,
+          "n": 135,
+          "p90": 44,
+          "small_sample": false
+        },
+        "days_issue_tail": {
+          "median": 1,
+          "n": 135,
+          "p90": 18,
+          "small_sample": false
+        },
+        "days_total": {
+          "median": 147,
+          "n": 141,
+          "p90": 595,
+          "small_sample": false
+        },
+        "permits": 141,
+        "review_cycles": {
+          "median": 3,
+          "n": 141,
+          "p90": 5,
+          "small_sample": false
+        }
+      }
+    },
+    "eca_by_buffer": {
+      "0m": {
+        "inside": {
+          "corrections": {
+            "applicant_days_sum": 18092,
+            "applicant_share_of_review_days": 0.6492732818948501,
+            "combined_days_sum": 27865,
+            "paired_n": 77,
+            "permit_applicant_shares": {
+              "median": 0.5378151260504201,
+              "n": 77,
+              "p90": 0.8267622461170848,
+              "small_sample": false
+            },
+            "reported_n": 77,
+            "zero_n": 7,
+            "zero_share": 0.09090909090909091
+          },
+          "days_applicant": {
+            "median": 119,
+            "n": 77,
+            "p90": 692,
+            "small_sample": false
+          },
+          "days_city": {
+            "median": 93,
+            "n": 77,
+            "p90": 198,
+            "small_sample": false
+          },
+          "days_initial_review": {
+            "median": 28.0,
+            "n": 76,
+            "p90": 49,
+            "small_sample": false
+          },
+          "days_issue_tail": {
+            "median": 1,
+            "n": 77,
+            "p90": 23,
+            "small_sample": false
+          },
+          "days_total": {
+            "median": 253,
+            "n": 77,
+            "p90": 849,
+            "small_sample": false
+          },
+          "permits": 77,
+          "review_cycles": {
+            "median": 4,
+            "n": 77,
+            "p90": 6,
+            "small_sample": false
+          }
+        },
+        "outside": {
+          "corrections": {
+            "applicant_days_sum": 29970,
+            "applicant_share_of_review_days": 0.6224816184106675,
+            "combined_days_sum": 48146,
+            "paired_n": 220,
+            "permit_applicant_shares": {
+              "median": 0.48672566371681414,
+              "n": 219,
+              "p90": 0.8156521739130435,
+              "small_sample": false
+            },
+            "reported_n": 231,
+            "zero_n": 31,
+            "zero_share": 0.1341991341991342
+          },
+          "days_applicant": {
+            "median": 55,
+            "n": 231,
+            "p90": 315,
+            "small_sample": false
+          },
+          "days_city": {
+            "median": 62.0,
+            "n": 232,
+            "p90": 136,
+            "small_sample": false
+          },
+          "days_initial_review": {
+            "median": 24.0,
+            "n": 232,
+            "p90": 44,
+            "small_sample": false
+          },
+          "days_issue_tail": {
+            "median": 1.0,
+            "n": 232,
+            "p90": 14,
+            "small_sample": false
+          },
+          "days_total": {
+            "median": 119.5,
+            "n": 242,
+            "p90": 506,
+            "small_sample": false
+          },
+          "permits": 243,
+          "review_cycles": {
+            "median": 3,
+            "n": 243,
+            "p90": 4,
+            "small_sample": false
+          }
+        },
+        "unknown": {
+          "corrections": {
+            "applicant_days_sum": 0,
+            "applicant_share_of_review_days": null,
+            "combined_days_sum": 0,
+            "paired_n": 0,
+            "permit_applicant_shares": {
+              "n": 0,
+              "small_sample": true
+            },
+            "reported_n": 0,
+            "zero_n": 0,
+            "zero_share": null
+          },
+          "days_applicant": {
+            "n": 0,
+            "small_sample": true
+          },
+          "days_city": {
+            "n": 0,
+            "small_sample": true
+          },
+          "days_initial_review": {
+            "n": 0,
+            "small_sample": true
+          },
+          "days_issue_tail": {
+            "n": 0,
+            "small_sample": true
+          },
+          "days_total": {
+            "n": 0,
+            "small_sample": true
+          },
+          "permits": 0,
+          "review_cycles": {
+            "n": 0,
+            "small_sample": true
+          }
+        }
+      },
+      "15m": {
+        "inside": {
+          "corrections": {
+            "applicant_days_sum": 36085,
+            "applicant_share_of_review_days": 0.6247403047091413,
+            "combined_days_sum": 57760,
+            "paired_n": 197,
+            "permit_applicant_shares": {
+              "median": 0.5369488001386121,
+              "n": 196,
+              "p90": 0.8161157024793388,
+              "small_sample": false
+            },
+            "reported_n": 200,
+            "zero_n": 26,
+            "zero_share": 0.13
+          },
+          "days_applicant": {
+            "median": 84.5,
+            "n": 200,
+            "p90": 413,
+            "small_sample": false
+          },
+          "days_city": {
+            "median": 82.0,
+            "n": 198,
+            "p90": 179,
+            "small_sample": false
+          },
+          "days_initial_review": {
+            "median": 27,
+            "n": 197,
+            "p90": 53,
+            "small_sample": false
+          },
+          "days_issue_tail": {
+            "median": 1.5,
+            "n": 198,
+            "p90": 18,
+            "small_sample": false
+          },
+          "days_total": {
+            "median": 188.5,
+            "n": 200,
+            "p90": 701,
+            "small_sample": false
+          },
+          "permits": 201,
+          "review_cycles": {
+            "median": 3,
+            "n": 201,
+            "p90": 5,
+            "small_sample": false
+          }
+        },
+        "outside": {
+          "corrections": {
+            "applicant_days_sum": 11977,
+            "applicant_share_of_review_days": 0.6562380143553778,
+            "combined_days_sum": 18251,
+            "paired_n": 100,
+            "permit_applicant_shares": {
+              "median": 0.44275,
+              "n": 100,
+              "p90": 0.8074712643678161,
+              "small_sample": false
+            },
+            "reported_n": 108,
+            "zero_n": 12,
+            "zero_share": 0.1111111111111111
+          },
+          "days_applicant": {
+            "median": 36.0,
+            "n": 108,
+            "p90": 281,
+            "small_sample": false
+          },
+          "days_city": {
+            "median": 41,
+            "n": 111,
+            "p90": 114,
+            "small_sample": false
+          },
+          "days_initial_review": {
+            "median": 22,
+            "n": 111,
+            "p90": 39,
+            "small_sample": false
+          },
+          "days_issue_tail": {
+            "median": 1,
+            "n": 111,
+            "p90": 12,
+            "small_sample": false
+          },
+          "days_total": {
+            "median": 90,
+            "n": 119,
+            "p90": 357,
+            "small_sample": false
+          },
+          "permits": 119,
+          "review_cycles": {
+            "median": 2,
+            "n": 119,
+            "p90": 4,
+            "small_sample": false
+          }
+        },
+        "unknown": {
+          "corrections": {
+            "applicant_days_sum": 0,
+            "applicant_share_of_review_days": null,
+            "combined_days_sum": 0,
+            "paired_n": 0,
+            "permit_applicant_shares": {
+              "n": 0,
+              "small_sample": true
+            },
+            "reported_n": 0,
+            "zero_n": 0,
+            "zero_share": null
+          },
+          "days_applicant": {
+            "n": 0,
+            "small_sample": true
+          },
+          "days_city": {
+            "n": 0,
+            "small_sample": true
+          },
+          "days_initial_review": {
+            "n": 0,
+            "small_sample": true
+          },
+          "days_issue_tail": {
+            "n": 0,
+            "small_sample": true
+          },
+          "days_total": {
+            "n": 0,
+            "small_sample": true
+          },
+          "permits": 0,
+          "review_cycles": {
+            "n": 0,
+            "small_sample": true
+          }
+        }
+      },
+      "30m": {
+        "inside": {
+          "corrections": {
+            "applicant_days_sum": 41048,
+            "applicant_share_of_review_days": 0.6229493269391286,
+            "combined_days_sum": 65893,
+            "paired_n": 237,
+            "permit_applicant_shares": {
+              "median": 0.5177732539931099,
+              "n": 236,
+              "p90": 0.8161157024793388,
+              "small_sample": false
+            },
+            "reported_n": 242,
+            "zero_n": 29,
+            "zero_share": 0.11983471074380166
+          },
+          "days_applicant": {
+            "median": 80.0,
+            "n": 242,
+            "p90": 400,
+            "small_sample": false
+          },
+          "days_city": {
+            "median": 77,
+            "n": 239,
+            "p90": 173,
+            "small_sample": false
+          },
+          "days_initial_review": {
+            "median": 26.0,
+            "n": 238,
+            "p90": 49,
+            "small_sample": false
+          },
+          "days_issue_tail": {
+            "median": 1,
+            "n": 239,
+            "p90": 21,
+            "small_sample": false
+          },
+          "days_total": {
+            "median": 181,
+            "n": 243,
+            "p90": 635,
+            "small_sample": false
+          },
+          "permits": 244,
+          "review_cycles": {
+            "median": 3.0,
+            "n": 244,
+            "p90": 5,
+            "small_sample": false
+          }
+        },
+        "outside": {
+          "corrections": {
+            "applicant_days_sum": 7014,
+            "applicant_share_of_review_days": 0.6932200039533505,
+            "combined_days_sum": 10118,
+            "paired_n": 60,
+            "permit_applicant_shares": {
+              "median": 0.4753289473684211,
+              "n": 60,
+              "p90": 0.8042857142857143,
+              "small_sample": false
+            },
+            "reported_n": 66,
+            "zero_n": 9,
+            "zero_share": 0.13636363636363635
+          },
+          "days_applicant": {
+            "median": 30.0,
+            "n": 66,
+            "p90": 170,
+            "small_sample": false
+          },
+          "days_city": {
+            "median": 33.0,
+            "n": 70,
+            "p90": 86,
+            "small_sample": false
+          },
+          "days_initial_review": {
+            "median": 21.0,
+            "n": 70,
+            "p90": 39,
+            "small_sample": false
+          },
+          "days_issue_tail": {
+            "median": 1.0,
+            "n": 70,
+            "p90": 6,
+            "small_sample": false
+          },
+          "days_total": {
+            "median": 70.0,
+            "n": 76,
+            "p90": 262,
+            "small_sample": false
+          },
+          "permits": 76,
+          "review_cycles": {
+            "median": 2.0,
+            "n": 76,
+            "p90": 4,
+            "small_sample": false
+          }
+        },
+        "unknown": {
+          "corrections": {
+            "applicant_days_sum": 0,
+            "applicant_share_of_review_days": null,
+            "combined_days_sum": 0,
+            "paired_n": 0,
+            "permit_applicant_shares": {
+              "n": 0,
+              "small_sample": true
+            },
+            "reported_n": 0,
+            "zero_n": 0,
+            "zero_share": null
+          },
+          "days_applicant": {
+            "n": 0,
+            "small_sample": true
+          },
+          "days_city": {
+            "n": 0,
+            "small_sample": true
+          },
+          "days_initial_review": {
+            "n": 0,
+            "small_sample": true
+          },
+          "days_issue_tail": {
+            "n": 0,
+            "small_sample": true
+          },
+          "days_total": {
+            "n": 0,
+            "small_sample": true
+          },
+          "permits": 0,
+          "review_cycles": {
+            "n": 0,
+            "small_sample": true
+          }
+        }
+      }
+    },
+    "last_24_months": {
+      "corrections": {
+        "applicant_days_sum": 17211,
+        "applicant_share_of_review_days": 0.6936003868783751,
+        "combined_days_sum": 24814,
+        "paired_n": 89,
+        "permit_applicant_shares": {
+          "median": 0.5680473372781065,
+          "n": 89,
+          "p90": 0.835016835016835,
+          "small_sample": false
+        },
+        "reported_n": 93,
+        "zero_n": 11,
+        "zero_share": 0.11827956989247312
+      },
+      "days_applicant": {
+        "median": 69,
+        "n": 93,
+        "p90": 483,
+        "small_sample": false
+      },
+      "days_city": {
+        "median": 57,
+        "n": 91,
+        "p90": 140,
+        "small_sample": false
+      },
+      "days_initial_review": {
+        "median": 21,
+        "n": 91,
+        "p90": 42,
+        "small_sample": false
+      },
+      "days_issue_tail": {
+        "median": 2,
+        "n": 91,
+        "p90": 16,
+        "small_sample": false
+      },
+      "days_total": {
+        "median": 144,
+        "n": 95,
+        "p90": 707,
+        "small_sample": false
+      },
+      "permits": 95,
+      "review_cycles": {
+        "median": 3,
+        "n": 95,
+        "p90": 5,
+        "small_sample": false
+      }
+    },
+    "no_plan_review": {
+      "corrections": {
+        "applicant_days_sum": 0,
+        "applicant_share_of_review_days": null,
+        "combined_days_sum": 0,
+        "paired_n": 0,
+        "permit_applicant_shares": {
+          "n": 0,
+          "small_sample": true
+        },
+        "reported_n": 8,
+        "zero_n": 8,
+        "zero_share": 1.0
+      },
+      "days_applicant": {
+        "median": 0.0,
+        "n": 8,
+        "small_sample": true
+      },
+      "days_city": {
+        "n": 0,
+        "small_sample": true
+      },
+      "days_initial_review": {
+        "n": 0,
+        "small_sample": true
+      },
+      "days_issue_tail": {
+        "n": 0,
+        "small_sample": true
+      },
+      "days_total": {
+        "median": 0.0,
+        "n": 8,
+        "small_sample": true
+      },
+      "permits": 8,
+      "review_cycles": {
+        "median": 0.0,
+        "n": 8,
+        "small_sample": true
+      }
+    },
+    "other_property_types": {
+      "corrections": {
+        "applicant_days_sum": 4777,
+        "applicant_share_of_review_days": 0.5618017170410443,
+        "combined_days_sum": 8503,
+        "paired_n": 29,
+        "permit_applicant_shares": {
+          "median": 0.5311475409836065,
+          "n": 29,
+          "p90": 0.8375796178343949,
+          "small_sample": false
+        },
+        "reported_n": 30,
+        "zero_n": 4,
+        "zero_share": 0.13333333333333333
+      },
+      "days_applicant": {
+        "median": 59.0,
+        "n": 30,
+        "p90": 263,
+        "small_sample": false
+      },
+      "days_city": {
+        "median": 59,
+        "n": 29,
+        "p90": 144,
+        "small_sample": false
+      },
+      "days_initial_review": {
+        "median": 23,
+        "n": 29,
+        "p90": 61,
+        "small_sample": false
+      },
+      "days_issue_tail": {
+        "median": 2,
+        "n": 29,
+        "p90": 61,
+        "small_sample": false
+      },
+      "days_total": {
+        "median": 155.0,
+        "n": 30,
+        "p90": 328,
+        "small_sample": false
+      },
+      "permits": 30,
+      "review_cycles": {
+        "median": 3.0,
+        "n": 30,
+        "p90": 5,
+        "small_sample": false
+      }
+    },
+    "reviewed_under_other_record": {
+      "corrections": {
+        "applicant_days_sum": 0,
+        "applicant_share_of_review_days": 0.0,
+        "combined_days_sum": 4567,
+        "paired_n": 19,
+        "permit_applicant_shares": {
+          "median": 0.0,
+          "n": 18,
+          "small_sample": true
+        },
+        "reported_n": 20,
+        "zero_n": 20,
+        "zero_share": 1.0
+      },
+      "days_applicant": {
+        "median": 0.0,
+        "n": 20,
+        "p90": 0,
+        "small_sample": false
+      },
+      "days_city": {
+        "median": 116,
+        "n": 19,
+        "small_sample": true
+      },
+      "days_initial_review": {
+        "median": 116,
+        "n": 19,
+        "small_sample": true
+      },
+      "days_issue_tail": {
+        "median": 3,
+        "n": 19,
+        "small_sample": true
+      },
+      "days_total": {
+        "median": 116,
+        "n": 19,
+        "small_sample": true
+      },
+      "permits": 20,
+      "review_cycles": {
+        "median": 0.0,
+        "n": 20,
+        "p90": 0,
+        "small_sample": false
+      }
+    }
+  }
+}

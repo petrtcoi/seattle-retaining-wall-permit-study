@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc" font-family="Helvetica,Arial,sans-serif">
+<title id="title">City and applicant time</title><desc id="desc">All permits (n=320): City review time: 69 median days, Applicant correction time: 67.5 median days; Outside mapped landslide-prone areas (n=243): City review time: 62 median days, Applicant correction time: 55 median days; Inside mapped landslide-prone areas (n=77): City review time: 93 median days, Applicant correction time: 119 median days</desc>
+<rect width="1200" height="675" fill="#fbfaf6"/>
+<text x="60" y="83" fill="#17231f" font-size="44" text-anchor="start" font-weight="700">City and applicant time</text>
+<text x="60" y="126" fill="#5f6b66" font-size="24" text-anchor="start" font-weight="400">Median calendar days during plan review</text>
+<path d="M60 587H1140" stroke="#c8cec8"/>
+<text x="60" y="615" fill="#5f6b66" font-size="17" text-anchor="start" font-weight="400">Source: Seattle Slope &amp; Wall analysis of City of Seattle SDCI building permit records, updated 2026-12-09. CC BY 4.0.</text>
+<text x="60" y="641" fill="#5f6b66" font-size="17" text-anchor="start" font-weight="400">seattleslopeandwall.com/field-notes/seattle-retaining-wall-permit-times-and-costs/</text>
+<rect x="60" y="163" width="20" height="20" rx="4" fill="#007a5e"/>
+<text x="90" y="181" fill="#17231f" font-size="22" text-anchor="start" font-weight="400">City review time</text>
+<rect x="340" y="163" width="20" height="20" rx="4" fill="#c9772b"/>
+<text x="370" y="181" fill="#17231f" font-size="22" text-anchor="start" font-weight="400">Applicant correction time</text>
+<path d="M400 228V553" stroke="#c8cec8"/>
+<text x="60" y="254" fill="#17231f" font-size="26" text-anchor="start" font-weight="700">All permits</text>
+<text x="60" y="286" fill="#5f6b66" font-size="21" text-anchor="start" font-weight="400">n = 320</text>
+<rect x="400" y="239" width="345" height="29" rx="4" fill="#007a5e"/>
+<text x="757" y="261" fill="#17231f" font-size="23" text-anchor="start" font-weight="700">69 days</text>
+<rect x="400" y="274" width="337.5" height="29" rx="4" fill="#c9772b"/>
+<text x="749.5" y="296" fill="#17231f" font-size="23" text-anchor="start" font-weight="700">67.5 days</text>
+<text x="60" y="366" fill="#17231f" font-size="26" text-anchor="start" font-weight="700">Outside mapped</text>
+<text x="60" y="392" fill="#17231f" font-size="26" text-anchor="start" font-weight="700">landslide-prone areas</text>
+<text x="60" y="424" fill="#5f6b66" font-size="21" text-anchor="start" font-weight="400">n = 243</text>
+<rect x="400" y="351" width="310" height="29" rx="4" fill="#007a5e"/>
+<text x="722" y="373" fill="#17231f" font-size="23" text-anchor="start" font-weight="700">62 days</text>
+<rect x="400" y="386" width="275" height="29" rx="4" fill="#c9772b"/>
+<text x="687" y="408" fill="#17231f" font-size="23" text-anchor="start" font-weight="700">55 days</text>
+<text x="60" y="478" fill="#17231f" font-size="26" text-anchor="start" font-weight="700">Inside mapped</text>
+<text x="60" y="504" fill="#17231f" font-size="26" text-anchor="start" font-weight="700">landslide-prone areas</text>
+<text x="60" y="536" fill="#5f6b66" font-size="21" text-anchor="start" font-weight="400">n = 77</text>
+<rect x="400" y="463" width="465" height="29" rx="4" fill="#007a5e"/>
+<text x="877" y="485" fill="#17231f" font-size="23" text-anchor="start" font-weight="700">93 days</text>
+<rect x="400" y="498" width="595" height="29" rx="4" fill="#c9772b"/>
+<text x="1007" y="520" fill="#17231f" font-size="23" text-anchor="start" font-weight="700">119 days</text>
+</svg>
